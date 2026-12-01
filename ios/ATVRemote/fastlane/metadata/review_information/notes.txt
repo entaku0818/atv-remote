@@ -1,7 +1,6 @@
-Physical-device demonstration — Guideline 2.1
-Attached: PocketRemote-iPhoneAir-iOS27-Build3.mp4 (72 seconds).
-Device: iPhone Air, iOS 27. App: 1.0.0 (3), installed via TestFlight. Device/OS/build details were confirmed by the developer.
-The recording starts on the initial TV-discovery screen immediately after launch; the tap that launches the app is not included. It shows TV selection, entry of the TV pairing code, successful connection, directional/OK/Home commands, volume controls, and opening Settings. The app reports a Xiaomi MiTV-MOSR4 TV; the foreground TV app changes during the demonstration. This is a physical-device screen recording, not a simulator or screenshot-demo mode. The TV display itself is not filmed.
+Version 1.0.1 (4) — remote UI update
+This update reorganizes the existing remote controls: separate directional buttons, larger Back/Home controls, power in the upper-right toolbar, and URL entry in a dedicated sheet opened with “動画URLをTVへ”. The local-network protocol and supported TV requirements are unchanged.
+The previous approval for 1.0.0 (3) included a developer-provided physical-device demonstration on iPhone Air / iOS 27. That historical recording shows the previous UI and is not a recording of this build. No simulator screenshot mode is included in the Release build.
 
 Purpose and audience
 Pocket Remote is a consumer utility for owners of compatible Google TV / Android TV devices who want to use an iPhone or iPad as an additional remote. It provides directional navigation, OK, Back, Home, volume, mute, power commands, and sending a URL to a compatible app on the TV. It does not provide or stream video content.
