@@ -28,6 +28,65 @@ final class ATVRemoteUITests: XCTestCase {
         add(guide)
     }
 
+    func testRemoteControlsStayInPlaceAndURLSheetPreservesInput() {
+        let app = XCUIApplication()
+        app.launchArguments += ["--store-screenshots"]
+        app.launch()
+        app.staticTexts["リビングのTV"].tap()
+        let center = app.buttons["決定"]
+        XCTAssertTrue(center.waitForExistence(timeout: 5))
+        XCTAssertTrue(app.buttons["tvPower"].exists)
+        XCTAssertFalse(app.textFields["appLinkURL"].exists)
+        let initialCenter = center.frame.midY
+        attach(app, name: "implementation-remote")
+        center.tap()
+        XCTAssertTrue(app.staticTexts["remoteResult"].waitForExistence(timeout: 5))
+        XCTAssertEqual(center.frame.midY, initialCenter, accuracy: 1)
+        attach(app, name: "implementation-feedback")
+
+        app.buttons["openAppLink"].tap()
+        let input = app.textFields["appLinkURL"]
+        XCTAssertTrue(input.waitForExistence(timeout: 5))
+        XCTAssertFalse(app.buttons["TVで開く"].isEnabled)
+        input.tap()
+        input.typeText("https://example.com/video")
+        XCTAssertTrue(app.buttons["TVで開く"].isEnabled)
+        attach(app, name: "implementation-url-sheet")
+        app.buttons["閉じる"].tap()
+        XCTAssertTrue(center.waitForExistence(timeout: 5))
+        XCTAssertEqual(center.frame.midY, initialCenter, accuracy: 1)
+        app.buttons["openAppLink"].tap()
+        XCTAssertEqual(input.value as? String, "https://example.com/video")
+    }
+
+    func testRemoteAtAccessibilityTextSize() {
+        let app = XCUIApplication()
+        app.launchArguments += [
+            "--store-screenshots",
+            "-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityXXXL"
+        ]
+        app.launch()
+        let device = app.staticTexts["リビングのTV"]
+        for _ in 0..<5 where !device.isHittable { app.swipeUp() }
+        XCTAssertTrue(device.waitForExistence(timeout: 5))
+        device.tap()
+        let center = app.buttons["決定"]
+        XCTAssertTrue(center.waitForExistence(timeout: 5))
+        let urlButton = app.buttons["openAppLink"]
+        for _ in 0..<4 where !urlButton.isHittable { app.swipeUp() }
+        XCTAssertTrue(urlButton.isHittable)
+        attach(app, name: "implementation-accessibility-text")
+        urlButton.tap()
+        XCTAssertTrue(app.textFields["appLinkURL"].waitForExistence(timeout: 5))
+    }
+
+    private func attach(_ app: XCUIApplication, name: String) {
+        let attachment = XCTAttachment(screenshot: app.screenshot())
+        attachment.name = name
+        attachment.lifetime = .keepAlways
+        add(attachment)
+    }
+
     func testSettingsAndPrivacyAreAvailableWithoutATV() {
         let app = XCUIApplication()
         app.launch()

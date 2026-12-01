@@ -7,6 +7,8 @@ struct RemoteView: View {
     @StateObject private var history = LinkHistory.shared
     @Environment(\.scenePhase) private var scenePhase
     @State private var appLinkURL = ""
+    @State private var showAppLink = false
+    @ScaledMetric(relativeTo: .body) private var feedbackHeight = 80.0
 
     init(device: DeviceDiscovery.Device) {
         self.device = device
@@ -21,26 +23,78 @@ struct RemoteView: View {
     }
 
     var body: some View {
-        ScrollView {
-            VStack(spacing: 24) {
-                statusView
-                if viewModel.phase == .connected {
-                    resultView
-                    dpadView
-                    systemKeysView
-                    volumeView
-                    appLinkView
+        GeometryReader { geometry in
+            ScrollView {
+                VStack(spacing: 16) {
+                    statusView
+                    if viewModel.phase == .connected {
+                        feedbackView
+                        Spacer(minLength: 0)
+                        dpadView(diameter: min(96, (geometry.size.width - 56) / 3))
+                        systemKeysView
+                        volumeView
+                        Button {
+                            showAppLink = true
+                        } label: {
+                            HStack {
+                                Label {
+                                    Text("動画URLをTVへ").foregroundStyle(Color.primary)
+                                } icon: {
+                                    Image(systemName: "link")
+                                }
+                                Spacer()
+                                Image(systemName: "chevron.right")
+                                    .font(.footnote.weight(.semibold))
+                            }
+                            .padding(.horizontal, 20)
+                            .frame(minHeight: 56)
+                        }
+                        .buttonStyle(RemoteControlStyle())
+                        .accessibilityIdentifier("openAppLink")
+                    }
+                    #if DEBUG
+                    if !ProcessInfo.processInfo.arguments.contains("--store-screenshots") {
+                        DiagnosticsView()
+                    }
+                    #endif
                 }
-                #if DEBUG
-                if !ProcessInfo.processInfo.arguments.contains("--store-screenshots") {
-                    DiagnosticsView()
-                }
-                #endif
+                .padding(20)
+                .frame(maxWidth: 480)
+                .frame(minHeight: geometry.size.height, alignment: .top)
+                .frame(maxWidth: .infinity)
             }
-            .padding()
         }
         .navigationTitle(device.name)
         .navigationBarTitleDisplayMode(.inline)
+        .toolbar {
+            if viewModel.phase == .connected {
+                Button {
+                    viewModel.send(.keycodePower, label: "電源")
+                } label: {
+                    Image(systemName: "power")
+                        .frame(minWidth: 44, minHeight: 44)
+                }
+                .accessibilityLabel("TVの電源")
+                .accessibilityIdentifier("tvPower")
+            }
+        }
+        .sheet(isPresented: $showAppLink) {
+            NavigationStack {
+                ScrollView {
+                    VStack(spacing: 20) {
+                        appLinkView
+                        resultView
+                    }
+                    .padding(20)
+                }
+                .navigationTitle("動画URLをTVへ")
+                .navigationBarTitleDisplayMode(.inline)
+                .toolbar {
+                    Button("閉じる") { showAppLink = false }
+                }
+            }
+            .presentationDetents([.medium, .large])
+        }
         .task {
             #if DEBUG
             if ProcessInfo.processInfo.arguments.contains("--store-screenshots") { return }
@@ -57,6 +111,9 @@ struct RemoteView: View {
         }
     }
 
+}
+
+extension RemoteView {
     @ViewBuilder
     private var statusView: some View {
         switch viewModel.phase {
@@ -101,23 +158,41 @@ struct RemoteView: View {
         }
     }
 
-    private var dpadView: some View {
+    private var feedbackView: some View {
+        ScrollView {
+            if viewModel.result != nil {
+                resultView
+            } else {
+                Text("TVに接続しています。")
+                    .foregroundStyle(.secondary)
+                    .frame(maxWidth: .infinity)
+                    .padding(.vertical, 12)
+            }
+        }
+        .frame(height: feedbackHeight)
+    }
+
+    private func dpadView(diameter: CGFloat) -> some View {
         VStack(spacing: 8) {
-            keyButton("chevron.up", .keycodeDpadUp, label: "上")
+            keyButton("chevron.up", .keycodeDpadUp, label: "上", diameter: diameter)
             HStack(spacing: 8) {
-                keyButton("chevron.left", .keycodeDpadLeft, label: "左")
+                keyButton("chevron.left", .keycodeDpadLeft, label: "左", diameter: diameter)
                 Button {
                     viewModel.send(.keycodeDpadCenter, label: "OK")
                 } label: {
                     Text("OK")
-                        .font(.headline)
-                        .frame(width: 64, height: 64)
+                        .font(.title2.weight(.semibold))
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.5)
+                        .frame(width: diameter, height: diameter)
+                        .background(Color.accentColor, in: Circle())
+                        .foregroundStyle(.white)
                 }
-                .buttonStyle(.borderedProminent)
+                .buttonStyle(RemoteControlStyle(isCircular: true, isPrimary: true))
                 .accessibilityLabel("決定")
-                keyButton("chevron.right", .keycodeDpadRight, label: "右")
+                keyButton("chevron.right", .keycodeDpadRight, label: "右", diameter: diameter)
             }
-            keyButton("chevron.down", .keycodeDpadDown, label: "下")
+            keyButton("chevron.down", .keycodeDpadDown, label: "下", diameter: diameter)
         }
     }
 
@@ -126,7 +201,6 @@ struct RemoteView: View {
             HStack(spacing: 12) { systemButtons }
             VStack(spacing: 12) { systemButtons }
         }
-        .buttonStyle(.bordered)
     }
 
     private var systemButtons: some View {
@@ -134,29 +208,39 @@ struct RemoteView: View {
             Button {
                 viewModel.send(.keycodeBack, label: "戻る")
             } label: {
-                Label("戻る", systemImage: "arrow.uturn.backward")
+                Label {
+                    Text("戻る").foregroundStyle(Color.primary)
+                } icon: {
+                    Image(systemName: "arrow.uturn.backward")
+                }
+                    .frame(maxWidth: .infinity, minHeight: 56)
+                    .padding(.horizontal, 12)
             }
             Button {
                 viewModel.send(.keycodeHome, label: "ホーム")
             } label: {
-                Label("ホーム", systemImage: "house")
-            }
-            Button {
-                viewModel.send(.keycodePower, label: "電源")
-            } label: {
-                Label("電源", systemImage: "power")
+                Label {
+                    Text("ホーム").foregroundStyle(Color.primary)
+                } icon: {
+                    Image(systemName: "house")
+                }
+                    .frame(maxWidth: .infinity, minHeight: 56)
+                    .padding(.horizontal, 12)
             }
         }
-        .buttonStyle(.bordered)
+        .font(.headline)
+        .buttonStyle(RemoteControlStyle())
     }
 
     private var appLinkView: some View {
         VStack(spacing: 8) {
             Text("TVに対応アプリがある動画URLを送れます。すべてのURLの再生を保証するものではありません。")
-                .font(.caption)
+                .font(.body)
                 .foregroundStyle(.secondary)
             HStack(spacing: 8) {
-                TextField("アプリのURL（例: https://tver.jp/episodes/...）", text: $appLinkURL)
+                TextField("https://tver.jp/episodes/...", text: $appLinkURL)
+                    .accessibilityLabel("動画のURL")
+                    .accessibilityIdentifier("appLinkURL")
                     .textFieldStyle(.roundedBorder)
                     .keyboardType(.URL)
                     .autocorrectionDisabled()
@@ -167,10 +251,11 @@ struct RemoteView: View {
                 viewModel.launch(appLinkURL)
             } label: {
                 Label("TVで開く", systemImage: "play.tv")
-                    .frame(maxWidth: .infinity)
+                    .frame(maxWidth: .infinity, minHeight: 44)
             }
             .buttonStyle(.borderedProminent)
-            .disabled(RemoteInput.linkError(appLinkURL.trimmingCharacters(in: .whitespacesAndNewlines)) != nil)
+            .disabled(viewModel.phase != .connected
+                || RemoteInput.linkError(appLinkURL.trimmingCharacters(in: .whitespacesAndNewlines)) != nil)
         }
     }
 
@@ -196,6 +281,7 @@ struct RemoteView: View {
         } label: {
             Image(systemName: "clock.arrow.circlepath")
                 .font(.title3)
+                .frame(minWidth: 44, minHeight: 44)
                 .accessibilityLabel("送った履歴")
         }
     }
@@ -209,7 +295,7 @@ struct RemoteView: View {
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .padding(12)
                 .background(Self.color(for: result.kind).opacity(0.12), in: RoundedRectangle(cornerRadius: 10))
-                .animation(.default, value: result)
+                .accessibilityIdentifier("remoteResult")
         }
     }
 
@@ -231,26 +317,46 @@ struct RemoteView: View {
         }
     }
 
-    private func keyButton(_ systemImage: String, _ key: Remote_RemoteKeyCode, label: String) -> some View {
+    private func keyButton(
+        _ systemImage: String, _ key: Remote_RemoteKeyCode, label: String, diameter: CGFloat = 80
+    ) -> some View {
         Button {
             viewModel.send(key, label: label)
         } label: {
             Image(systemName: systemImage)
-                .frame(width: 64, height: 64)
+                .font(.title2.weight(.semibold))
+                .dynamicTypeSize(...DynamicTypeSize.xxxLarge)
+                .frame(width: diameter, height: diameter)
         }
         .accessibilityLabel(label)
-        .buttonStyle(.bordered)
+        .buttonStyle(RemoteControlStyle(isCircular: true))
     }
 
     private var volumeView: some View {
-        HStack {
-            Button("音量を下げる", systemImage: "speaker.minus") { viewModel.send(.keycodeVolumeDown, label: "音量を下げる") }
-            Button("消音", systemImage: "speaker.slash") { viewModel.send(.keycodeVolumeMute, label: "消音") }
-            Button("音量を上げる", systemImage: "speaker.plus") { viewModel.send(.keycodeVolumeUp, label: "音量を上げる") }
+        HStack(spacing: 24) {
+            keyButton("speaker.minus", .keycodeVolumeDown, label: "音量を下げる", diameter: 56)
+            keyButton("speaker.slash", .keycodeVolumeMute, label: "消音", diameter: 56)
+            keyButton("speaker.plus", .keycodeVolumeUp, label: "音量を上げる", diameter: 56)
         }
-        .labelStyle(.iconOnly)
-        .buttonStyle(.bordered)
-        .controlSize(.large)
     }
 
+}
+
+private struct RemoteControlStyle: ButtonStyle {
+    var isCircular = false
+    var isPrimary = false
+
+    func makeBody(configuration: Configuration) -> some View {
+        configuration.label
+            .foregroundStyle(isPrimary ? Color.white : Color.accentColor)
+            .background {
+                if isCircular {
+                    Circle().fill(isPrimary ? Color.accentColor : Color(.secondarySystemBackground))
+                } else {
+                    Capsule().fill(Color(.secondarySystemBackground))
+                }
+            }
+            .contentShape(Rectangle())
+            .opacity(configuration.isPressed ? 0.65 : 1)
+    }
 }
