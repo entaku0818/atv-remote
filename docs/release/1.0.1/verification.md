@@ -23,3 +23,12 @@
 - 実TVによる新ビルドのキー・音量・電源・URL起動、VoiceOverの実機確認は未実施。
 
 [Appleスクリーンショット仕様](https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications)
+
+## 提出結果（2026-12-02 00:12 JST）
+
+- build upload `COMPLETE`、build `VALID` / `APP_STORE_ELIGIBLE` を確認して1.0.1へビルド4を選択。
+- 9枚すべての `assetDeliveryState=COMPLETE`、ローカルMD5との一致、3枠ごとのリモコン→検索→ガイド順を読み戻し確認。
+- `submissionState=WAITING_FOR_REVIEW`、`appStoreState=WAITING_FOR_REVIEW`、`appVersionState=WAITING_FOR_REVIEW`。
+- `releaseType=AFTER_APPROVAL`（既存と同じ承認後自動公開）。価格・配信地域・既存公開版を維持。
+- 提出ID/版ID/ビルドIDは `submission-receipt.json`。署名鍵・トークン・私的な審査連絡先は記録していない。
+- 更新画像はMacのプレビューで直接開いている。

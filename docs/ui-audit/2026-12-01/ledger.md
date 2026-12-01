@@ -14,3 +14,7 @@
 - 案1を選択後、本人が実装を明示依頼。既存の監査資料を保全して実装へ移行。
 - UI実装・14件のiOS全テスト・Swift package12件・SwiftLint・Androidゲートを検証。最大文字サイズ画像を確認してアイコン拡大を修正、対象テスト再成功。
 - 実装記録はimplementation/notes.md、視覚比較はimplementation/comparison.png、最終QAはrepoルートdesign-qa.md。
+
+## 更新申請
+
+2026-12-02、本人の追加依頼で1.0.1 (4)と新スクショ9枚をApp Storeへ提出。API読み戻しでWAITING_FOR_REVIEWを確認。詳細はdocs/release/1.0.1/verification.md。
