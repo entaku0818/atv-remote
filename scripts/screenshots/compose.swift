@@ -1,17 +1,25 @@
 // Compose original simulator captures; app pixels are never redrawn.
-// Usage: swift compose.swift input.png output.png remote|home|guide iphone|ipad
+// Usage: swift compose.swift input.png output.png remote|home|guide iphone|iphone-medium|ipad
 import AppKit
 let args = CommandLine.arguments
 precondition(args.count == 5)
 let source = NSImage(contentsOfFile: args[1])!
 let ipad = args[4] == "ipad"
-let width = ipad ? 2048 : 1320
-let height = ipad ? 2732 : 2868
-let w = CGFloat(width), h = CGFloat(height)
+let medium = args[4] == "iphone-medium"
+let width = ipad ? 2048 : (medium ? 1206 : 1320)
+let height = ipad ? 2732 : (medium ? 2622 : 2868)
+let w: CGFloat = ipad ? 2048 : 1320
+let h: CGFloat = ipad ? 2732 : 2868
 let cg = CGContext(data: nil, width: width, height: height, bitsPerComponent: 8,
     bytesPerRow: width * 4, space: CGColorSpace(name: CGColorSpace.sRGB)!,
     bitmapInfo: CGImageAlphaInfo.noneSkipLast.rawValue)!
 NSGraphicsContext.saveGraphicsState()
+if medium {
+    let scale = CGFloat(width) / w
+    cg.setFillColor(NSColor(srgbRed: 0.025, green: 0.055, blue: 0.14, alpha: 1).cgColor)
+    cg.fill(CGRect(x: 0, y: 0, width: width, height: height))
+    cg.scaleBy(x: scale, y: scale)
+}
 NSGraphicsContext.current = NSGraphicsContext(cgContext: cg, flipped: false)
 let blue = NSColor(srgbRed: 0.13, green: 0.40, blue: 0.91, alpha: 1)
 let navy = NSColor(srgbRed: 0.025, green: 0.055, blue: 0.14, alpha: 1)
@@ -29,7 +37,7 @@ func text(_ string: String, top: CGFloat, size: CGFloat, color: NSColor = .white
         [.font:font,.foregroundColor:color,.paragraphStyle:paragraph])
 }
 let titles: [String:(String,String,String)] = [
-    "remote":("いつものTVを、\n手のひらから。","方向キー・ホーム・音量を、ひとつの画面で。","Google TV / Android TV 対応"),
+    "remote":("いつものTVを、\n手のひらから。","大きなキーで、迷わず操作。","Google TV / Android TV 対応"),
     "home":("電源を入れて、\n同じWi-Fiへ。","ネットワークにつながったTVを検索。","電源OFFでネットワーク接続が切れるTVは検出できません"),
     "guide":("つながらない時も、\n手順がわかる。","接続の条件と確認ポイントを、アプリ内に。","TVのネットワーク初期設定は別途必要です")
 ]

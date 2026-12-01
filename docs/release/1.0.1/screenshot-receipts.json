@@ -1,0 +1,47 @@
+[
+  {
+    "file": "01-iphone-remote.png",
+    "id": "7b000019-7336-824e-8012-e6fda93d40fd",
+    "md5": "86fb51c7ea5ef98b4fe12fc922f93281"
+  },
+  {
+    "file": "02-iphone-home.png",
+    "id": "33c00019-7336-824e-8019-9349795088ff",
+    "md5": "b0fab9008e56621a44fe207c58a9bd22"
+  },
+  {
+    "file": "03-iphone-guide.png",
+    "id": "a3c00019-7336-824e-8022-47faff3362ef",
+    "md5": "7cb120fc79ae5778859febe317e8ae49"
+  },
+  {
+    "file": "01-iphone-medium-remote.png",
+    "id": "82000019-7336-824e-801a-38bc52636865",
+    "md5": "1869f525f7e44407dca4c13dc2befec3"
+  },
+  {
+    "file": "02-iphone-medium-home.png",
+    "id": "d5000019-7336-824e-800d-d20977b587f8",
+    "md5": "6fcc9af79f6cf710a2087825e98981c8"
+  },
+  {
+    "file": "03-iphone-medium-guide.png",
+    "id": "e3400019-7336-824e-8010-ba67707e9ce9",
+    "md5": "13afec7a56152bfee915e76c3f178483"
+  },
+  {
+    "file": "01-ipad-remote.png",
+    "id": "f2400019-7336-824e-803c-4202047bdfb9",
+    "md5": "47aafdd307d159781bcb9bbd144fd56c"
+  },
+  {
+    "file": "02-ipad-home.png",
+    "id": "12800019-7336-824e-801a-29c7476b7dea",
+    "md5": "b70218b6f7621093728445664045e36f"
+  },
+  {
+    "file": "03-ipad-guide.png",
+    "id": "f3c00019-7336-824e-8037-0e145bafbe87",
+    "md5": "3f3ffdd08f6b395d0805f0ad6c0626d1"
+  }
+]
