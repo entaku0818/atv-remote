@@ -1,5 +1,5 @@
-Version 1.0.1 (4) — remote UI update
-This update reorganizes the existing remote controls: separate directional buttons, larger Back/Home controls, power in the upper-right toolbar, and URL entry in a dedicated sheet opened with “動画URLをTVへ”. The local-network protocol and supported TV requirements are unchanged.
+Version 1.0.2 (5) — App Store metadata update
+This update changes the Japanese App Store subtitle and description for users who have lost their remote. The app functionality and UI are identical to the approved version 1.0.1 (4). The app still requires a compatible TV that is powered on and already connected to the same local network.
 The previous approval for 1.0.0 (3) included a developer-provided physical-device demonstration on iPhone Air / iOS 27. That historical recording shows the previous UI and is not a recording of this build. No simulator screenshot mode is included in the Release build.
 
 Purpose and audience
