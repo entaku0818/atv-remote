@@ -1,0 +1,2692 @@
+{
+  "fetched_at": "2026-12-14T14:50:53.206324+00:00",
+  "lookup": {
+    "resultCount": 1,
+    "results": [
+      {
+        "isGameCenterEnabled": false,
+        "artistViewUrl": "https://apps.apple.com/jp/developer/takuya-endo/id1601100107?uo=4",
+        "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/cf/ed/e6cfedb3-d953-9f10-c6a9-008c405f106f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/cf/ed/e6cfedb3-d953-9f10-c6a9-008c405f106f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+        "screenshotUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9b/1e/39/9b1e3985-d0b7-5818-fbd4-3fe2114b301b/01-iphone-remote.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/90/a5/f4/90a5f4ea-8a09-e8db-cce2-fcd8c68e5cfd/02-iphone-home.png/320x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d0/d6/c3/d0d6c339-de88-3903-8d8e-09e2b13d0b23/03-iphone-guide.png/320x480bb.jpg"
+        ],
+        "ipadScreenshotUrls": [
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/b3/73/d5b373c5-3037-48f1-3b58-417052e69ccc/01-ipad-remote.png/360x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/15/4b/40/154b40cc-d6e6-26f0-7d06-8db3d10e6e89/02-ipad-home.png/360x480bb.jpg",
+          "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4b/8a/0d/4b8a0d10-23cb-e833-8882-64684db78fd6/03-ipad-guide.png/360x480bb.jpg"
+        ],
+        "appletvScreenshotUrls": [],
+        "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/cf/ed/e6cfedb3-d953-9f10-c6a9-008c405f106f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+        "supportedDevices": [
+          "iPhone5s-iPhone5s",
+          "iPadAir-iPadAir",
+          "iPadAirCellular-iPadAirCellular",
+          "iPadMiniRetina-iPadMiniRetina",
+          "iPadMiniRetinaCellular-iPadMiniRetinaCellular",
+          "iPhone6-iPhone6",
+          "iPhone6Plus-iPhone6Plus",
+          "iPadAir2-iPadAir2",
+          "iPadAir2Cellular-iPadAir2Cellular",
+          "iPadMini3-iPadMini3",
+          "iPadMini3Cellular-iPadMini3Cellular",
+          "iPodTouchSixthGen-iPodTouchSixthGen",
+          "iPhone6s-iPhone6s",
+          "iPhone6sPlus-iPhone6sPlus",
+          "iPadMini4-iPadMini4",
+          "iPadMini4Cellular-iPadMini4Cellular",
+          "iPadPro-iPadPro",
+          "iPadProCellular-iPadProCellular",
+          "iPadPro97-iPadPro97",
+          "iPadPro97Cellular-iPadPro97Cellular",
+          "iPhoneSE-iPhoneSE",
+          "iPhone7-iPhone7",
+          "iPhone7Plus-iPhone7Plus",
+          "iPad611-iPad611",
+          "iPad612-iPad612",
+          "iPad71-iPad71",
+          "iPad72-iPad72",
+          "iPad73-iPad73",
+          "iPad74-iPad74",
+          "iPhone8-iPhone8",
+          "iPhone8Plus-iPhone8Plus",
+          "iPhoneX-iPhoneX",
+          "iPad75-iPad75",
+          "iPad76-iPad76",
+          "iPhoneXS-iPhoneXS",
+          "iPhoneXSMax-iPhoneXSMax",
+          "iPhoneXR-iPhoneXR",
+          "iPad812-iPad812",
+          "iPad834-iPad834",
+          "iPad856-iPad856",
+          "iPad878-iPad878",
+          "iPadMini5-iPadMini5",
+          "iPadMini5Cellular-iPadMini5Cellular",
+          "iPadAir3-iPadAir3",
+          "iPadAir3Cellular-iPadAir3Cellular",
+          "iPodTouchSeventhGen-iPodTouchSeventhGen",
+          "iPhone11-iPhone11",
+          "iPhone11Pro-iPhone11Pro",
+          "iPadSeventhGen-iPadSeventhGen",
+          "iPadSeventhGenCellular-iPadSeventhGenCellular",
+          "iPhone11ProMax-iPhone11ProMax",
+          "iPhoneSESecondGen-iPhoneSESecondGen",
+          "iPadProSecondGen-iPadProSecondGen",
+          "iPadProSecondGenCellular-iPadProSecondGenCellular",
+          "iPadProFourthGen-iPadProFourthGen",
+          "iPadProFourthGenCellular-iPadProFourthGenCellular",
+          "iPhone12Mini-iPhone12Mini",
+          "iPhone12-iPhone12",
+          "iPhone12Pro-iPhone12Pro",
+          "iPhone12ProMax-iPhone12ProMax",
+          "iPadAir4-iPadAir4",
+          "iPadAir4Cellular-iPadAir4Cellular",
+          "iPadEighthGen-iPadEighthGen",
+          "iPadEighthGenCellular-iPadEighthGenCellular",
+          "iPadProThirdGen-iPadProThirdGen",
+          "iPadProThirdGenCellular-iPadProThirdGenCellular",
+          "iPadProFifthGen-iPadProFifthGen",
+          "iPadProFifthGenCellular-iPadProFifthGenCellular",
+          "iPhone13Pro-iPhone13Pro",
+          "iPhone13ProMax-iPhone13ProMax",
+          "iPhone13Mini-iPhone13Mini",
+          "iPhone13-iPhone13",
+          "iPadMiniSixthGen-iPadMiniSixthGen",
+          "iPadMiniSixthGenCellular-iPadMiniSixthGenCellular",
+          "iPadNinthGen-iPadNinthGen",
+          "iPadNinthGenCellular-iPadNinthGenCellular",
+          "iPhoneSEThirdGen-iPhoneSEThirdGen",
+          "iPadAirFifthGen-iPadAirFifthGen",
+          "iPadAirFifthGenCellular-iPadAirFifthGenCellular",
+          "iPhone14-iPhone14",
+          "iPhone14Plus-iPhone14Plus",
+          "iPhone14Pro-iPhone14Pro",
+          "iPhone14ProMax-iPhone14ProMax",
+          "iPadTenthGen-iPadTenthGen",
+          "iPadTenthGenCellular-iPadTenthGenCellular",
+          "iPadPro11FourthGen-iPadPro11FourthGen",
+          "iPadPro11FourthGenCellular-iPadPro11FourthGenCellular",
+          "iPadProSixthGen-iPadProSixthGen",
+          "iPadProSixthGenCellular-iPadProSixthGenCellular",
+          "iPhone15-iPhone15",
+          "iPhone15Plus-iPhone15Plus",
+          "iPhone15Pro-iPhone15Pro",
+          "iPhone15ProMax-iPhone15ProMax",
+          "iPadAir11M2-iPadAir11M2",
+          "iPadAir11M2Cellular-iPadAir11M2Cellular",
+          "iPadAir13M2-iPadAir13M2",
+          "iPadAir13M2Cellular-iPadAir13M2Cellular",
+          "iPadPro11M4-iPadPro11M4",
+          "iPadPro11M4Cellular-iPadPro11M4Cellular",
+          "iPadPro13M4-iPadPro13M4",
+          "iPadPro13M4Cellular-iPadPro13M4Cellular",
+          "iPhone16-iPhone16",
+          "iPhone16Plus-iPhone16Plus",
+          "iPhone16Pro-iPhone16Pro",
+          "iPhone16ProMax-iPhone16ProMax",
+          "iPadMiniA17Pro-iPadMiniA17Pro",
+          "iPadMiniA17ProCellular-iPadMiniA17ProCellular",
+          "iPhone16e-iPhone16e",
+          "iPadA16-iPadA16",
+          "iPadA16Cellular-iPadA16Cellular",
+          "iPadAir11M3-iPadAir11M3",
+          "iPadAir11M3Cellular-iPadAir11M3Cellular",
+          "iPadAir13M3-iPadAir13M3",
+          "iPadAir13M3Cellular-iPadAir13M3Cellular",
+          "iPhone17Pro-iPhone17Pro",
+          "iPhone17ProMax-iPhone17ProMax",
+          "iPhone17-iPhone17",
+          "iPhoneAir-iPhoneAir",
+          "iPadPro11M5-iPadPro11M5",
+          "iPadPro11M5Cellular-iPadPro11M5Cellular",
+          "iPadPro13M5-iPadPro13M5",
+          "iPadPro13M5Cellular-iPadPro13M5Cellular",
+          "iPhone17e-iPhone17e",
+          "iPadAir11M4-iPadAir11M4",
+          "iPadAir11M4Cellular-iPadAir11M4Cellular",
+          "iPadAir13M4-iPadAir13M4",
+          "iPadAir13M4Cellular-iPadAir13M4Cellular",
+          "iPhone18Pro-iPhone18Pro",
+          "iPhone18ProMax-iPhone18ProMax",
+          "iPhoneDuo-iPhoneDuo",
+          "iPadMiniA20Pro-iPadMiniA20Pro",
+          "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
+        ],
+        "advisories": [],
+        "kind": "software",
+        "features": [
+          "iosUniversal"
+        ],
+        "currentVersionReleaseDate": "2026-12-05T01:00:31Z",
+        "trackCensoredName": "ポケットリモコン",
+        "trackViewUrl": "https://apps.apple.com/jp/app/%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%AA%E3%83%A2%E3%82%B3%E3%83%B3/id6831694414?uo=4",
+        "contentAdvisoryRating": "4+",
+        "averageUserRating": 0,
+        "languageCodesISO2A": [
+          "JA"
+        ],
+        "fileSizeBytes": "2975744",
+        "formattedPrice": "¥480",
+        "userRatingCountForCurrentVersion": 0,
+        "trackContentRating": "4+",
+        "averageUserRatingForCurrentVersion": 0,
+        "artistId": 1601100107,
+        "artistName": "Takuya Endo",
+        "genres": [
+          "ユーティリティ"
+        ],
+        "price": 480.0,
+        "trackName": "ポケットリモコン",
+        "trackId": 6831694414,
+        "releaseNotes": "App Storeの説明文とサブタイトルを更新しました。\nアプリの機能に変更はありません。",
+        "releaseDate": "2026-11-08T08:00:00Z",
+        "isVppDeviceBasedLicensingEnabled": true,
+        "minimumOsVersion": "17.0",
+        "genreIds": [
+          "6002"
+        ],
+        "sellerName": "Takuya Endo",
+        "primaryGenreName": "Utilities",
+        "primaryGenreId": 6002,
+        "version": "1.0.2",
+        "wrapperType": "software",
+        "currency": "JPY",
+        "description": "リモコンを無くしてしまったあなたに。\niPhone / iPadから、対応するGoogle TV / Android TVを操作できます。\nTV本体や付属リモコンで電源を入れ、iPhone / iPadと同じWi-Fi（ネットワーク）に接続すると、対応するGoogle TV / Android TVをアプリで検索できます。TV画面に表示されたコードでペアリングして使います。\n\nアプリの購入だけで、方向キー、決定、戻る、ホーム、音量、消音、電源、動画URLの送信を利用できます。\nアプリ内課金や月額料金はありません。\n\n利用には、ネットワーク設定済みでAndroid TV Remote Serviceに対応したTVが必要です。\nすべての機種・機能での動作を保証するものではありません。購入前にTVがAndroid TV Remote Serviceに対応していることをご確認ください。\n電源OFF時にネットワーク接続が切れるTVは、アプリから発見したり電源を入れたりできません。まずTV本体や付属リモコンで電源を入れてください。\nTVがネットワークに接続されていない場合、このアプリだけでTVのネットワーク初期設定はできません。\n電源や音量、URL起動の動作はTV・音響機器・インストール済みアプリによって異なります。\n\nGoogleおよび各動画サービスとは関係のない非公式アプリです。",
+        "bundleId": "com.entaku.pocketremote",
+        "userRatingCount": 0
+      }
+    ]
+  },
+  "google tv リモコン": {
+    "count": 118,
+    "apps": [
+      {
+        "position": 1,
+        "id": 746894884,
+        "name": "Google TV: 映画やテレビを観る"
+      },
+      {
+        "position": 2,
+        "id": 6796473847,
+        "name": "Google TV用スマートリモコン"
+      },
+      {
+        "position": 3,
+        "id": 6832132694,
+        "name": "Google TV用リモコン"
+      },
+      {
+        "position": 4,
+        "id": 680819774,
+        "name": "Google Home"
+      },
+      {
+        "position": 5,
+        "id": 6443877058,
+        "name": "リモコン アプリ スマート テレビ用"
+      },
+      {
+        "position": 6,
+        "id": 1668755298,
+        "name": "Remote for Android TV"
+      },
+      {
+        "position": 7,
+        "id": 6793614720,
+        "name": "Zapp Android TVリモコン"
+      },
+      {
+        "position": 8,
+        "id": 6792488368,
+        "name": "リモコン (TV)"
+      },
+      {
+        "position": 9,
+        "id": 6508171029,
+        "name": "テレビリモコン · Mando"
+      },
+      {
+        "position": 10,
+        "id": 6746162794,
+        "name": "TVRem - テレビリモコンスマート"
+      },
+      {
+        "position": 11,
+        "id": 6462814601,
+        "name": "Fochro - Remote for Chromecast"
+      },
+      {
+        "position": 12,
+        "id": 1174078549,
+        "name": "Apple TV"
+      },
+      {
+        "position": 13,
+        "id": 1591238748,
+        "name": "汎用テレビリモコン"
+      },
+      {
+        "position": 14,
+        "id": 6471257645,
+        "name": "画面ミラーリングアプリ：スマホからTVへ"
+      },
+      {
+        "position": 15,
+        "id": 6478243483,
+        "name": "テレビリモコン Universo TV"
+      },
+      {
+        "position": 16,
+        "id": 6794905746,
+        "name": "テレビリモコン & リモコンアプリ for Android"
+      },
+      {
+        "position": 17,
+        "id": 6747942719,
+        "name": "テレビリモコン ►"
+      },
+      {
+        "position": 18,
+        "id": 6740205332,
+        "name": "テレビリモコン - ユニバーサルコントロール"
+      },
+      {
+        "position": 19,
+        "id": 1539419805,
+        "name": "TV Remote - テレビリモコンアプリ"
+      },
+      {
+        "position": 20,
+        "id": 6444176737,
+        "name": "Chromecast・キャストくろーむきゃすと"
+      },
+      {
+        "position": 21,
+        "id": 1266484060,
+        "name": "VideoCast: Chromecast＆テレビ"
+      },
+      {
+        "position": 22,
+        "id": 1621229655,
+        "name": "Sony | BRAVIA Connect"
+      },
+      {
+        "position": 23,
+        "id": 6751969364,
+        "name": "Couchpad: テレビリモコン"
+      },
+      {
+        "position": 24,
+        "id": 6711348143,
+        "name": "Android TV Remote"
+      },
+      {
+        "position": 25,
+        "id": 6752670850,
+        "name": "Tivi: テレビリモコン 万能アプリ"
+      },
+      {
+        "position": 26,
+        "id": 6841501117,
+        "name": "Mi Remote: テレビリモコン"
+      },
+      {
+        "position": 27,
+        "id": 6514320458,
+        "name": "TV Remote TCL"
+      },
+      {
+        "position": 28,
+        "id": 545519333,
+        "name": "Amazon Prime Video"
+      },
+      {
+        "position": 29,
+        "id": 6756779477,
+        "name": "テレビリモコン : TVGO"
+      },
+      {
+        "position": 30,
+        "id": 6837849830,
+        "name": "テレビリモコン: Tapzy"
+      },
+      {
+        "position": 31,
+        "id": 6760300356,
+        "name": "Any TV: リモコン"
+      },
+      {
+        "position": 32,
+        "id": 6444097595,
+        "name": "MagicMote : テレビリモコン"
+      },
+      {
+        "position": 33,
+        "id": 6740401390,
+        "name": "ハイセンス 用リモコン TV - HiRemote"
+      },
+      {
+        "position": 34,
+        "id": 6746798716,
+        "name": "TCL テレビリモコン: リモコンアプリ"
+      },
+      {
+        "position": 35,
+        "id": 6806555548,
+        "name": "テレビリモコン – スマホで操作"
+      },
+      {
+        "position": 36,
+        "id": 6760643177,
+        "name": "リモコン-エアコンとテレビ対応万能リモコン"
+      },
+      {
+        "position": 37,
+        "id": 6754980987,
+        "name": "ハイセンス 用リモコン Pro"
+      },
+      {
+        "position": 38,
+        "id": 6794738882,
+        "name": "リモコン スマートTV"
+      },
+      {
+        "position": 39,
+        "id": 6782253840,
+        "name": "Beam テレビ リモコン 無料：スマートTV用アプリ"
+      },
+      {
+        "position": 40,
+        "id": 6502294224,
+        "name": "TV Remote - リモコン"
+      },
+      {
+        "position": 41,
+        "id": 6755069387,
+        "name": "Myra: テレビリモコン"
+      },
+      {
+        "position": 42,
+        "id": 6754846030,
+        "name": "Command Air - TVリモコン"
+      },
+      {
+        "position": 43,
+        "id": 6759647565,
+        "name": "テレビリモコン ソニー・パナソニック対応"
+      },
+      {
+        "position": 44,
+        "id": 6737787477,
+        "name": "Remoto：テレビ用リモコン"
+      },
+      {
+        "position": 45,
+        "id": 6467252904,
+        "name": "ユニバーサルリモート・テレビ用リモコン"
+      },
+      {
+        "position": 46,
+        "id": 6756948796,
+        "name": "AIRemote - TVリモコン"
+      },
+      {
+        "position": 47,
+        "id": 6772452240,
+        "name": "テレビリモコン｜スマホで操作できる万能リモコンアプリ"
+      },
+      {
+        "position": 48,
+        "id": 6749225248,
+        "name": "AnyTV リモコン: 汎用スマートテレビ・WiFi操作"
+      },
+      {
+        "position": 49,
+        "id": 6755586655,
+        "name": "Airemote: テレビリモコン"
+      },
+      {
+        "position": 50,
+        "id": 6761300374,
+        "name": "Flex Remote - テレビリモコン"
+      },
+      {
+        "position": 51,
+        "id": 6783482736,
+        "name": "Remote - Smart TV"
+      },
+      {
+        "position": 52,
+        "id": 6446478390,
+        "name": "テレビリモコンアプリ TV Remote Control"
+      },
+      {
+        "position": 53,
+        "id": 6789307679,
+        "name": "Hisense Smart TV リモコン"
+      },
+      {
+        "position": 54,
+        "id": 6754206812,
+        "name": "テレビリモコン・スマートTV操作 – TVee"
+      },
+      {
+        "position": 55,
+        "id": 6797655496,
+        "name": "TV Remote for Google & Android"
+      },
+      {
+        "position": 56,
+        "id": 6779209585,
+        "name": "TV REMOTE for Bravia"
+      },
+      {
+        "position": 57,
+        "id": 6797069228,
+        "name": "Zapp: テレビリモコン・リモコンアプリ"
+      },
+      {
+        "position": 58,
+        "id": 6788550028,
+        "name": "Zap：テレビリモコン"
+      },
+      {
+        "position": 59,
+        "id": 6834141640,
+        "name": "HMote: Hisense テレビ用リモコン"
+      },
+      {
+        "position": 60,
+        "id": 6478119018,
+        "name": "テレビリモコン・TV Remote Control App"
+      },
+      {
+        "position": 61,
+        "id": 6835591511,
+        "name": "ALink TV Remote"
+      },
+      {
+        "position": 62,
+        "id": 6834239830,
+        "name": "テレビリモコン - 1001 TVs"
+      },
+      {
+        "position": 63,
+        "id": 6748601888,
+        "name": "LG TV用リモコン / All TV"
+      },
+      {
+        "position": 64,
+        "id": 6477999906,
+        "name": "Mi TV Remote Control・テレビのリモコン"
+      },
+      {
+        "position": 65,
+        "id": 6759204071,
+        "name": "Remote for Google & Android TV"
+      },
+      {
+        "position": 66,
+        "id": 6796001501,
+        "name": "テレビ リモコン · ユニバーサル"
+      },
+      {
+        "position": 67,
+        "id": 6827164196,
+        "name": "Remmo: スマートテレビ リモコン"
+      },
+      {
+        "position": 68,
+        "id": 6768583161,
+        "name": "Remoto - テレビリモコン"
+      },
+      {
+        "position": 69,
+        "id": 6768721884,
+        "name": "Remote TV テレビリモコン"
+      },
+      {
+        "position": 70,
+        "id": 6805628220,
+        "name": "Universal: テレビ リモコン アプリ"
+      },
+      {
+        "position": 71,
+        "id": 6740245220,
+        "name": "ユニバーサル テレビリモコン 音声操作"
+      },
+      {
+        "position": 72,
+        "id": 6804572119,
+        "name": "スマートテレビリモコン: Aimio"
+      },
+      {
+        "position": 73,
+        "id": 6751764227,
+        "name": "万能テレビリモコン・TV Remote"
+      },
+      {
+        "position": 74,
+        "id": 6758618716,
+        "name": "テレビリモコン - TV Buddy"
+      },
+      {
+        "position": 75,
+        "id": 6770828404,
+        "name": "テレビリモコン & Screen Mirroring App"
+      },
+      {
+        "position": 76,
+        "id": 6758200639,
+        "name": "AS Remote: 万能テレビリモコン"
+      },
+      {
+        "position": 77,
+        "id": 6804466786,
+        "name": "Sofa: リモコン＆キーボード"
+      },
+      {
+        "position": 78,
+        "id": 6792331266,
+        "name": "Remoto - Android TV Remote"
+      },
+      {
+        "position": 79,
+        "id": 6818390073,
+        "name": "テレビリモコン（TCL対応）"
+      },
+      {
+        "position": 80,
+        "id": 6758676460,
+        "name": "テレビリモコン：写真・動画をキャスト"
+      },
+      {
+        "position": 81,
+        "id": 6817682889,
+        "name": "TameTV - 万能スマートテレビリモコン＆キャスト"
+      },
+      {
+        "position": 82,
+        "id": 6787425120,
+        "name": "RemoteOne TV Remote Controller"
+      },
+      {
+        "position": 83,
+        "id": 6833035155,
+        "name": "ONN Remote: Easy TV Control"
+      },
+      {
+        "position": 84,
+        "id": 6816343531,
+        "name": "Fjernbetjening – テレビリモコン"
+      },
+      {
+        "position": 85,
+        "id": 6825084512,
+        "name": "万能テレビリモコン · PULT"
+      },
+      {
+        "position": 86,
+        "id": 6775416470,
+        "name": "Remo: Smart TV Remote"
+      },
+      {
+        "position": 87,
+        "id": 6834771615,
+        "name": "TVCleanzer：Android TV 掃除"
+      },
+      {
+        "position": 88,
+        "id": 6450449512,
+        "name": "テレビリモコン - ユニバーサルリモコン"
+      },
+      {
+        "position": 89,
+        "id": 6476985447,
+        "name": "テレビリモコン：スマホで万能スマートTV操作"
+      },
+      {
+        "position": 90,
+        "id": 6782063854,
+        "name": "Wand：テレビリモコン"
+      },
+      {
+        "position": 91,
+        "id": 6829866013,
+        "name": "Remy: テレビリモコン"
+      },
+      {
+        "position": 92,
+        "id": 6834662627,
+        "name": "テレビリモコン - 万能リモコン・ソニー・シャープ・LG"
+      },
+      {
+        "position": 93,
+        "id": 6784768764,
+        "name": "EveryMote: Universal TV Remote"
+      },
+      {
+        "position": 94,
+        "id": 6772722617,
+        "name": "Hubr : Smart Tv Remote Control"
+      },
+      {
+        "position": 95,
+        "id": 6826505353,
+        "name": "Cingle: 万能テレビリモコン"
+      },
+      {
+        "position": 96,
+        "id": 6786569887,
+        "name": "ATV Connect"
+      },
+      {
+        "position": 97,
+        "id": 6815633060,
+        "name": "Signl - テレビリモコン"
+      },
+      {
+        "position": 98,
+        "id": 6831101157,
+        "name": "テレビリモコン ・ ユニバーサル"
+      },
+      {
+        "position": 99,
+        "id": 6821522232,
+        "name": "Element TV Remote Control"
+      },
+      {
+        "position": 100,
+        "id": 6777402977,
+        "name": "Zappy Remote"
+      },
+      {
+        "position": 101,
+        "id": 6803507304,
+        "name": "Remocon: 万能テレビリモコン"
+      },
+      {
+        "position": 102,
+        "id": 6836130363,
+        "name": "テレビ リモコン: スマートTV Wi-Fi"
+      },
+      {
+        "position": 103,
+        "id": 6782021079,
+        "name": "DR-TV-Remote"
+      },
+      {
+        "position": 104,
+        "id": 6761524112,
+        "name": "Smart Remote"
+      },
+      {
+        "position": 105,
+        "id": 6843297792,
+        "name": "テレビリモコン アプリ - RemoteKit"
+      },
+      {
+        "position": 106,
+        "id": 6837472055,
+        "name": "Mando TV IA: Android TV リモコン"
+      },
+      {
+        "position": 107,
+        "id": 6829470088,
+        "name": "Tellypup: テレビリモコン & キャスト"
+      },
+      {
+        "position": 108,
+        "id": 6816365686,
+        "name": "テレビリモコン : リモコンアプリ"
+      },
+      {
+        "position": 109,
+        "id": 6844388597,
+        "name": "TV Remote Controller: Wi-Fi"
+      },
+      {
+        "position": 110,
+        "id": 6836458793,
+        "name": "画面ミラーリング・テレビにキャスト"
+      },
+      {
+        "position": 111,
+        "id": 6840352542,
+        "name": "テレビリモコン：スマートTV・Fire TV対応"
+      },
+      {
+        "position": 112,
+        "id": 6843829955,
+        "name": "Plain TV Remote：テレビリモコン"
+      },
+      {
+        "position": 113,
+        "id": 6844059951,
+        "name": "Universal TV Remote: Smart"
+      },
+      {
+        "position": 114,
+        "id": 6831694414,
+        "name": "ポケットリモコン"
+      },
+      {
+        "position": 115,
+        "id": 6763655707,
+        "name": "Omni TV Remote Control"
+      },
+      {
+        "position": 116,
+        "id": 6836934985,
+        "name": "Home TV Remote - Universal"
+      },
+      {
+        "position": 117,
+        "id": 6789605027,
+        "name": "Remote TV - WiFi Control"
+      },
+      {
+        "position": 118,
+        "id": 6840228865,
+        "name": "TV Cast：テレビリモコン・ミラーリング"
+      }
+    ]
+  },
+  "android tv リモコン": {
+    "count": 187,
+    "apps": [
+      {
+        "position": 1,
+        "id": 1668755298,
+        "name": "Remote for Android TV"
+      },
+      {
+        "position": 2,
+        "id": 6443877058,
+        "name": "リモコン アプリ スマート テレビ用"
+      },
+      {
+        "position": 3,
+        "id": 6793614720,
+        "name": "Zapp Android TVリモコン"
+      },
+      {
+        "position": 4,
+        "id": 6711348143,
+        "name": "Android TV Remote"
+      },
+      {
+        "position": 5,
+        "id": 1670649189,
+        "name": "TV Remote - Universal"
+      },
+      {
+        "position": 6,
+        "id": 680819774,
+        "name": "Google Home"
+      },
+      {
+        "position": 7,
+        "id": 6478119018,
+        "name": "テレビリモコン・TV Remote Control App"
+      },
+      {
+        "position": 8,
+        "id": 6744244870,
+        "name": "Remote+ Android TV"
+      },
+      {
+        "position": 9,
+        "id": 934339109,
+        "name": "Tubio - Cast Web Videos to TV"
+      },
+      {
+        "position": 10,
+        "id": 6746162794,
+        "name": "TVRem - テレビリモコンスマート"
+      },
+      {
+        "position": 11,
+        "id": 6740205332,
+        "name": "テレビリモコン - ユニバーサルコントロール"
+      },
+      {
+        "position": 12,
+        "id": 6792488368,
+        "name": "リモコン (TV)"
+      },
+      {
+        "position": 13,
+        "id": 746894884,
+        "name": "Google TV: 映画やテレビを観る"
+      },
+      {
+        "position": 14,
+        "id": 1539090879,
+        "name": "テレビリモコン: TV Remote Control"
+      },
+      {
+        "position": 15,
+        "id": 6444176737,
+        "name": "Chromecast・キャストくろーむきゃすと"
+      },
+      {
+        "position": 16,
+        "id": 1447773150,
+        "name": "リモコン TV"
+      },
+      {
+        "position": 17,
+        "id": 6760101307,
+        "name": "Remoto: 多機能TVリモコン"
+      },
+      {
+        "position": 18,
+        "id": 6477382010,
+        "name": "ユニバーサルリモコン スマートTVとミラーリング・iMote"
+      },
+      {
+        "position": 19,
+        "id": 6755069387,
+        "name": "Myra: テレビリモコン"
+      },
+      {
+        "position": 20,
+        "id": 6446478390,
+        "name": "テレビリモコンアプリ TV Remote Control"
+      },
+      {
+        "position": 21,
+        "id": 1529106085,
+        "name": "スクリーンミラーリング・テレビキャスト・Air Screen"
+      },
+      {
+        "position": 22,
+        "id": 1492122256,
+        "name": "ユニバーサル TV リモコン."
+      },
+      {
+        "position": 23,
+        "id": 6476391520,
+        "name": "Universal TV Remote Control ◦"
+      },
+      {
+        "position": 24,
+        "id": 1591238748,
+        "name": "汎用テレビリモコン"
+      },
+      {
+        "position": 25,
+        "id": 6782253840,
+        "name": "Beam テレビ リモコン 無料：スマートTV用アプリ"
+      },
+      {
+        "position": 26,
+        "id": 6760300356,
+        "name": "Any TV: リモコン"
+      },
+      {
+        "position": 27,
+        "id": 323229106,
+        "name": "Waze カーナビ & 交通情報"
+      },
+      {
+        "position": 28,
+        "id": 1468495939,
+        "name": "スクリーンミラーリング・TV キャスト・#1 プロジェクター"
+      },
+      {
+        "position": 29,
+        "id": 6747715013,
+        "name": "TVリモコンアプリ：RIMO（スマートテレビ＋スティック）"
+      },
+      {
+        "position": 30,
+        "id": 1331889700,
+        "name": "MagiConnect T-Cast TCL Remote"
+      },
+      {
+        "position": 31,
+        "id": 6792331266,
+        "name": "Remoto - Android TV Remote"
+      },
+      {
+        "position": 32,
+        "id": 6737511126,
+        "name": "Remote for Android TV - ZEUS"
+      },
+      {
+        "position": 33,
+        "id": 6467252904,
+        "name": "ユニバーサルリモート・テレビ用リモコン"
+      },
+      {
+        "position": 34,
+        "id": 6746798716,
+        "name": "TCL テレビリモコン: リモコンアプリ"
+      },
+      {
+        "position": 35,
+        "id": 6508171029,
+        "name": "テレビリモコン · Mando"
+      },
+      {
+        "position": 36,
+        "id": 6670310483,
+        "name": "スクリーンミラーリング - TV Miracast"
+      },
+      {
+        "position": 37,
+        "id": 987425514,
+        "name": "Chromecast TV Streamer #1"
+      },
+      {
+        "position": 38,
+        "id": 1539419805,
+        "name": "TV Remote - テレビリモコンアプリ"
+      },
+      {
+        "position": 39,
+        "id": 6794905746,
+        "name": "テレビリモコン & リモコンアプリ for Android"
+      },
+      {
+        "position": 40,
+        "id": 1527843569,
+        "name": "テレビリモコン - りもこんテレビ -  テレビのリモコン"
+      },
+      {
+        "position": 41,
+        "id": 6514320458,
+        "name": "TV Remote TCL"
+      },
+      {
+        "position": 42,
+        "id": 6575368044,
+        "name": "LG Remote TV Control リモコン"
+      },
+      {
+        "position": 43,
+        "id": 6667110503,
+        "name": "シャオミ テレビリモコン・MI TV"
+      },
+      {
+        "position": 44,
+        "id": 546505307,
+        "name": "Zoom Workplace"
+      },
+      {
+        "position": 45,
+        "id": 6553976921,
+        "name": "テレビリモコンユニバーサルアプリ"
+      },
+      {
+        "position": 46,
+        "id": 1457468797,
+        "name": "Remote control for LG"
+      },
+      {
+        "position": 47,
+        "id": 6446948344,
+        "name": "DoCast: 画面ミラーリング＆テレビに無線キャスト"
+      },
+      {
+        "position": 48,
+        "id": 6800369427,
+        "name": "NoRemote: テレビリモコン"
+      },
+      {
+        "position": 49,
+        "id": 6759204071,
+        "name": "Remote for Google & Android TV"
+      },
+      {
+        "position": 50,
+        "id": 6443958773,
+        "name": "Remote Control for Android TV"
+      },
+      {
+        "position": 51,
+        "id": 6723898949,
+        "name": "Send files to Android TV"
+      },
+      {
+        "position": 52,
+        "id": 6502294224,
+        "name": "TV Remote - リモコン"
+      },
+      {
+        "position": 53,
+        "id": 6476518479,
+        "name": "Roku TV Smart Control リモコン"
+      },
+      {
+        "position": 54,
+        "id": 6788550028,
+        "name": "Zap：テレビリモコン"
+      },
+      {
+        "position": 55,
+        "id": 1631564230,
+        "name": "Universal Remote | Smart TV"
+      },
+      {
+        "position": 56,
+        "id": 1659282481,
+        "name": "Remote for Android Smart TV"
+      },
+      {
+        "position": 57,
+        "id": 6835591511,
+        "name": "ALink TV Remote"
+      },
+      {
+        "position": 58,
+        "id": 6783482736,
+        "name": "Remote - Smart TV"
+      },
+      {
+        "position": 59,
+        "id": 6475720048,
+        "name": "テレビリモコン - リモコン for TV Smart"
+      },
+      {
+        "position": 60,
+        "id": 6770344416,
+        "name": "Hey: ユニバーサル テレビリモコン"
+      },
+      {
+        "position": 61,
+        "id": 6736831241,
+        "name": "テレビリモコン ｜ LG Toshiba Sony"
+      },
+      {
+        "position": 62,
+        "id": 6739773815,
+        "name": "リモコン アプリ - テレビリモコン - りもこん テレビ"
+      },
+      {
+        "position": 63,
+        "id": 6747775334,
+        "name": "スマートTVリモコン: WiFi操作"
+      },
+      {
+        "position": 64,
+        "id": 6746048336,
+        "name": "TVリモートコントロール"
+      },
+      {
+        "position": 65,
+        "id": 6797655496,
+        "name": "TV Remote for Google & Android"
+      },
+      {
+        "position": 66,
+        "id": 6749923372,
+        "name": "Smart Remote for Android TVs"
+      },
+      {
+        "position": 67,
+        "id": 6745681594,
+        "name": "カープレイ カーナビ 同期 車アプリ かーぷれい 情報"
+      },
+      {
+        "position": 68,
+        "id": 6462814601,
+        "name": "Fochro - Remote for Chromecast"
+      },
+      {
+        "position": 69,
+        "id": 6745546254,
+        "name": "TVリモコン+:ユニバーサル"
+      },
+      {
+        "position": 70,
+        "id": 838579136,
+        "name": "Sam - tv remote"
+      },
+      {
+        "position": 71,
+        "id": 1523826729,
+        "name": "TV Cast for Chromecast !"
+      },
+      {
+        "position": 72,
+        "id": 6760404086,
+        "name": "Android TV Remote : TV Remote"
+      },
+      {
+        "position": 73,
+        "id": 6469695903,
+        "name": "テレビ用リモコン ー スマ ー トテレビを制御する ー 簡単"
+      },
+      {
+        "position": 74,
+        "id": 6754846030,
+        "name": "Command Air - TVリモコン"
+      },
+      {
+        "position": 75,
+        "id": 6806555548,
+        "name": "テレビリモコン – スマホで操作"
+      },
+      {
+        "position": 76,
+        "id": 1618469794,
+        "name": "Remote control tv smart"
+      },
+      {
+        "position": 77,
+        "id": 1632015521,
+        "name": "ミラーリング、ミラーキャスト for Chromecast"
+      },
+      {
+        "position": 78,
+        "id": 1574388860,
+        "name": "Sony ソニー Bravia TV リモコン"
+      },
+      {
+        "position": 79,
+        "id": 6457363321,
+        "name": "Air ミラーリング | Video Cast"
+      },
+      {
+        "position": 80,
+        "id": 6752670850,
+        "name": "Tivi: テレビリモコン 万能アプリ"
+      },
+      {
+        "position": 81,
+        "id": 1512756412,
+        "name": "ユニバーサルTVリモコン®"
+      },
+      {
+        "position": 82,
+        "id": 6737787477,
+        "name": "Remoto：テレビ用リモコン"
+      },
+      {
+        "position": 83,
+        "id": 989694495,
+        "name": "VNTVBOX - Android Tv Box"
+      },
+      {
+        "position": 84,
+        "id": 596642855,
+        "name": "Send Anywhere (ファイル転送・送信)"
+      },
+      {
+        "position": 85,
+        "id": 6736590014,
+        "name": "リモート for Chromecast GoogleTV"
+      },
+      {
+        "position": 86,
+        "id": 6747942719,
+        "name": "テレビリモコン ►"
+      },
+      {
+        "position": 87,
+        "id": 1662877979,
+        "name": "AirScreenPro"
+      },
+      {
+        "position": 88,
+        "id": 6469419826,
+        "name": "画面ミラーリング・TVキャスト"
+      },
+      {
+        "position": 89,
+        "id": 1570275114,
+        "name": "スマートテレビ用リモコン"
+      },
+      {
+        "position": 90,
+        "id": 6834239830,
+        "name": "テレビリモコン - 1001 TVs"
+      },
+      {
+        "position": 91,
+        "id": 6743468411,
+        "name": "Smart Cast: Mirror To PC & TV"
+      },
+      {
+        "position": 92,
+        "id": 1439422220,
+        "name": "テレビ用ユニバーサルリモコン"
+      },
+      {
+        "position": 93,
+        "id": 6794738882,
+        "name": "リモコン スマートTV"
+      },
+      {
+        "position": 94,
+        "id": 6444767582,
+        "name": "画面ミラーリング・スマホをTVへキャスト"
+      },
+      {
+        "position": 95,
+        "id": 454638411,
+        "name": "Messenger"
+      },
+      {
+        "position": 96,
+        "id": 991626968,
+        "name": "Smartify：LG TV のリモコン"
+      },
+      {
+        "position": 97,
+        "id": 6779209585,
+        "name": "TV REMOTE for Bravia"
+      },
+      {
+        "position": 98,
+        "id": 6761410464,
+        "name": "テレビリモコン: スマート スマホ 操作"
+      },
+      {
+        "position": 99,
+        "id": 336435697,
+        "name": "imo ビデオ通話＆テキスト"
+      },
+      {
+        "position": 100,
+        "id": 6744367075,
+        "name": "スマートテレビ用万能リモコンアプリ"
+      },
+      {
+        "position": 101,
+        "id": 1484794346,
+        "name": "Smart Mirror | TV & Device"
+      },
+      {
+        "position": 102,
+        "id": 310633997,
+        "name": "WhatsApp"
+      },
+      {
+        "position": 103,
+        "id": 6796473847,
+        "name": "Google TV用スマートリモコン"
+      },
+      {
+        "position": 104,
+        "id": 962194608,
+        "name": "Google フォト"
+      },
+      {
+        "position": 105,
+        "id": 6443671916,
+        "name": "TV Remote - Universal Control•"
+      },
+      {
+        "position": 106,
+        "id": 1557454007,
+        "name": "Smart TV Remote for Samsung"
+      },
+      {
+        "position": 107,
+        "id": 535886823,
+        "name": "Google Chrome - ウェブブラウザ"
+      },
+      {
+        "position": 108,
+        "id": 6825807387,
+        "name": "TVHomeX：テレビのホーム画面・リモコン・整理"
+      },
+      {
+        "position": 109,
+        "id": 6740245220,
+        "name": "ユニバーサル テレビリモコン 音声操作"
+      },
+      {
+        "position": 110,
+        "id": 6469784774,
+        "name": "スマートテレビ用リモコンアプリ"
+      },
+      {
+        "position": 111,
+        "id": 6756671164,
+        "name": "画面ミラーリング クロームキャスト CastX"
+      },
+      {
+        "position": 112,
+        "id": 6744585363,
+        "name": "Remote Control TV: Universal"
+      },
+      {
+        "position": 113,
+        "id": 6759647565,
+        "name": "テレビリモコン ソニー・パナソニック対応"
+      },
+      {
+        "position": 114,
+        "id": 6471477073,
+        "name": "Universal TV Remote Control+"
+      },
+      {
+        "position": 115,
+        "id": 6837397902,
+        "name": "Remote for Android TV +"
+      },
+      {
+        "position": 116,
+        "id": 6767229514,
+        "name": "万能リモコン-エアコンテレビ"
+      },
+      {
+        "position": 117,
+        "id": 1463019839,
+        "name": "Remote TV for Sony Bravia"
+      },
+      {
+        "position": 118,
+        "id": 6815980869,
+        "name": "ADB Remote: TV Touchscreen"
+      },
+      {
+        "position": 119,
+        "id": 1539892125,
+        "name": "AirDroid Cast-screen mirroring"
+      },
+      {
+        "position": 120,
+        "id": 6751969364,
+        "name": "Couchpad: テレビリモコン"
+      },
+      {
+        "position": 121,
+        "id": 1586029145,
+        "name": "Screen Mirroring • Chromecast"
+      },
+      {
+        "position": 122,
+        "id": 6755592247,
+        "name": "テレビリモコン - スマートテレビ ТV リモコン"
+      },
+      {
+        "position": 123,
+        "id": 6779069768,
+        "name": "AirAPK"
+      },
+      {
+        "position": 124,
+        "id": 6474010687,
+        "name": "リモコン Remote for Samsung TV"
+      },
+      {
+        "position": 125,
+        "id": 1670353817,
+        "name": "TV Remote: Universal Control ◦"
+      },
+      {
+        "position": 126,
+        "id": 6499265998,
+        "name": "AirMote: リモコンアプリ"
+      },
+      {
+        "position": 127,
+        "id": 1661733229,
+        "name": "LocalSend"
+      },
+      {
+        "position": 128,
+        "id": 6751764227,
+        "name": "万能テレビリモコン・TV Remote"
+      },
+      {
+        "position": 129,
+        "id": 6756125999,
+        "name": "テレビリモコン＆画面ミラーリング"
+      },
+      {
+        "position": 130,
+        "id": 6526117592,
+        "name": "ユニバーサルTVリモコン : スマートテレビコントロール"
+      },
+      {
+        "position": 131,
+        "id": 1473273518,
+        "name": "Remote for Samsung tv plus"
+      },
+      {
+        "position": 132,
+        "id": 6444097595,
+        "name": "MagicMote : テレビリモコン"
+      },
+      {
+        "position": 133,
+        "id": 1054699482,
+        "name": "CastStream: 画面ミラーリング"
+      },
+      {
+        "position": 134,
+        "id": 6841501117,
+        "name": "Mi Remote: テレビリモコン"
+      },
+      {
+        "position": 135,
+        "id": 6758781549,
+        "name": "Remote Plus - Smart TV Remote"
+      },
+      {
+        "position": 136,
+        "id": 1110145091,
+        "name": "FaceTime"
+      },
+      {
+        "position": 137,
+        "id": 6761379839,
+        "name": "テレビリモコン · スマート"
+      },
+      {
+        "position": 138,
+        "id": 6477999906,
+        "name": "Mi TV Remote Control・テレビのリモコン"
+      },
+      {
+        "position": 139,
+        "id": 6476610244,
+        "name": "TV Control Universal Remote"
+      },
+      {
+        "position": 140,
+        "id": 6468667025,
+        "name": "Smart TV Remote Control by TVR"
+      },
+      {
+        "position": 141,
+        "id": 6752803894,
+        "name": "TV Game Controller"
+      },
+      {
+        "position": 142,
+        "id": 6766221173,
+        "name": "Gamepad Remote For TV Games"
+      },
+      {
+        "position": 143,
+        "id": 6762194285,
+        "name": "Remote All: スマートTVリモコン・コントローラー"
+      },
+      {
+        "position": 144,
+        "id": 6473814281,
+        "name": "Universal TV Remote -TV Remote"
+      },
+      {
+        "position": 145,
+        "id": 6754206812,
+        "name": "テレビリモコン・スマートTV操作 – TVee"
+      },
+      {
+        "position": 146,
+        "id": 6740556805,
+        "name": "Car Auto Play: Connect & Sync"
+      },
+      {
+        "position": 147,
+        "id": 1609452263,
+        "name": "テレビリモコン +"
+      },
+      {
+        "position": 148,
+        "id": 6759782192,
+        "name": "Hey Remote: テレビリモコン"
+      },
+      {
+        "position": 149,
+        "id": 1464641321,
+        "name": "Send to TV • 写真動画スクリーンミラーリング"
+      },
+      {
+        "position": 150,
+        "id": 6834771615,
+        "name": "TVCleanzer：Android TV 掃除"
+      },
+      {
+        "position": 151,
+        "id": 1569183047,
+        "name": "Remote control for TCL"
+      },
+      {
+        "position": 152,
+        "id": 1469873659,
+        "name": "Remote TV for LG Smart"
+      },
+      {
+        "position": 153,
+        "id": 1517683455,
+        "name": "TV Surf Remote"
+      },
+      {
+        "position": 154,
+        "id": 6827164196,
+        "name": "Remmo: スマートテレビ リモコン"
+      },
+      {
+        "position": 155,
+        "id": 6826505353,
+        "name": "Cingle: 万能テレビリモコン"
+      },
+      {
+        "position": 156,
+        "id": 6837849830,
+        "name": "テレビリモコン: Tapzy"
+      },
+      {
+        "position": 157,
+        "id": 6792115850,
+        "name": "Widget Remote for TV"
+      },
+      {
+        "position": 158,
+        "id": 6755671893,
+        "name": "TVRemoteX: 万能テレビリモコン"
+      },
+      {
+        "position": 159,
+        "id": 1663632832,
+        "name": "TVリモコン：ユニバーサル制御"
+      },
+      {
+        "position": 160,
+        "id": 6816727652,
+        "name": "テレビリモコン ユニバーサル リモート"
+      },
+      {
+        "position": 161,
+        "id": 6805628220,
+        "name": "Universal: テレビ リモコン アプリ"
+      },
+      {
+        "position": 162,
+        "id": 6760211715,
+        "name": "AirHQ"
+      },
+      {
+        "position": 163,
+        "id": 6737553648,
+        "name": "Hisense TV Remote: SenseMote"
+      },
+      {
+        "position": 164,
+        "id": 6503682820,
+        "name": "テレビリモコン - Flicky"
+      },
+      {
+        "position": 165,
+        "id": 6748601888,
+        "name": "LG TV用リモコン / All TV"
+      },
+      {
+        "position": 166,
+        "id": 6477390759,
+        "name": "Android TV Kumanda - RemotEasy"
+      },
+      {
+        "position": 167,
+        "id": 6740451063,
+        "name": "Android TV Remote Control."
+      },
+      {
+        "position": 168,
+        "id": 6775416470,
+        "name": "Remo: Smart TV Remote"
+      },
+      {
+        "position": 169,
+        "id": 6501949944,
+        "name": "Remote for Samsung TV ･"
+      },
+      {
+        "position": 170,
+        "id": 6444865789,
+        "name": "ユニバーサルTVリモコン •"
+      },
+      {
+        "position": 171,
+        "id": 284882215,
+        "name": "Facebook"
+      },
+      {
+        "position": 172,
+        "id": 6761299481,
+        "name": "Miracast : Screen Mirroring ™"
+      },
+      {
+        "position": 173,
+        "id": 6747186280,
+        "name": "LGテレビリモコン"
+      },
+      {
+        "position": 174,
+        "id": 6761300374,
+        "name": "Flex Remote - テレビリモコン"
+      },
+      {
+        "position": 175,
+        "id": 1568456430,
+        "name": "Remote control for Mi Box"
+      },
+      {
+        "position": 176,
+        "id": 6782768053,
+        "name": "Smart TV Remote - AnyRemote"
+      },
+      {
+        "position": 177,
+        "id": 6497877683,
+        "name": "The tv app : Movie And Tv Show"
+      },
+      {
+        "position": 178,
+        "id": 6837472055,
+        "name": "Mando TV IA: Android TV リモコン"
+      },
+      {
+        "position": 179,
+        "id": 1514048532,
+        "name": "T Cast"
+      },
+      {
+        "position": 180,
+        "id": 6747077228,
+        "name": "ユニバーサルTVリモコン ⁺"
+      },
+      {
+        "position": 181,
+        "id": 6823909313,
+        "name": "CarCast: Car TV & Video Player"
+      },
+      {
+        "position": 182,
+        "id": 585027354,
+        "name": "Google マップ"
+      },
+      {
+        "position": 183,
+        "id": 1599008538,
+        "name": "Remote & Cast for Sony TVs"
+      },
+      {
+        "position": 184,
+        "id": 1567602430,
+        "name": "Zank Remote for Smart TVs, Box"
+      },
+      {
+        "position": 185,
+        "id": 6761654611,
+        "name": "TVリモコン · 万能リモコン."
+      },
+      {
+        "position": 186,
+        "id": 284815942,
+        "name": "Google アプリ"
+      },
+      {
+        "position": 187,
+        "id": 6749674718,
+        "name": "Car Auto Play: Sync & Connect"
+      }
+    ]
+  },
+  "テレビ リモコン": {
+    "count": 190,
+    "apps": [
+      {
+        "position": 1,
+        "id": 6443877058,
+        "name": "リモコン アプリ スマート テレビ用"
+      },
+      {
+        "position": 2,
+        "id": 6740205332,
+        "name": "テレビリモコン - ユニバーサルコントロール"
+      },
+      {
+        "position": 3,
+        "id": 907119932,
+        "name": "Unimote : テレビのリモコン"
+      },
+      {
+        "position": 4,
+        "id": 1589715946,
+        "name": "AQUOS TVリモコン"
+      },
+      {
+        "position": 5,
+        "id": 6804098641,
+        "name": "テレビリモコン｜スマートTVの電源ONもできる万能リモコン"
+      },
+      {
+        "position": 6,
+        "id": 947984433,
+        "name": "Amazon Fire TV"
+      },
+      {
+        "position": 7,
+        "id": 6462195257,
+        "name": "リモコンエール"
+      },
+      {
+        "position": 8,
+        "id": 1557459212,
+        "name": "Bravia Controller - Sony リモコン"
+      },
+      {
+        "position": 9,
+        "id": 6826505353,
+        "name": "Cingle: 万能テレビリモコン"
+      },
+      {
+        "position": 10,
+        "id": 6761410464,
+        "name": "テレビリモコン: スマート スマホ 操作"
+      },
+      {
+        "position": 11,
+        "id": 1591238748,
+        "name": "汎用テレビリモコン"
+      },
+      {
+        "position": 12,
+        "id": 959272872,
+        "name": "Panamote : パナソニックテレビのリモコン"
+      },
+      {
+        "position": 13,
+        "id": 6746162794,
+        "name": "TVRem - テレビリモコンスマート"
+      },
+      {
+        "position": 14,
+        "id": 590335696,
+        "name": "Panasonic TV Remote 2"
+      },
+      {
+        "position": 15,
+        "id": 1494893176,
+        "name": "テレビのリモコン"
+      },
+      {
+        "position": 16,
+        "id": 6756779477,
+        "name": "テレビリモコン : TVGO"
+      },
+      {
+        "position": 17,
+        "id": 1539090879,
+        "name": "テレビリモコン: TV Remote Control"
+      },
+      {
+        "position": 18,
+        "id": 6744367075,
+        "name": "スマートテレビ用万能リモコンアプリ"
+      },
+      {
+        "position": 19,
+        "id": 6478243483,
+        "name": "テレビリモコン Universo TV"
+      },
+      {
+        "position": 20,
+        "id": 6747715013,
+        "name": "TVリモコンアプリ：RIMO（スマートテレビ＋スティック）"
+      },
+      {
+        "position": 21,
+        "id": 6467252904,
+        "name": "ユニバーサルリモート・テレビ用リモコン"
+      },
+      {
+        "position": 22,
+        "id": 1444512403,
+        "name": "東芝リモコン - toshiba remote"
+      },
+      {
+        "position": 23,
+        "id": 6755069387,
+        "name": "Myra: テレビリモコン"
+      },
+      {
+        "position": 24,
+        "id": 6782253840,
+        "name": "Beam テレビ リモコン 無料：スマートTV用アプリ"
+      },
+      {
+        "position": 25,
+        "id": 6776238210,
+        "name": "テレビリモコン・万能リモコンアプリ"
+      },
+      {
+        "position": 26,
+        "id": 594171390,
+        "name": "Video & TV SideView: Remote"
+      },
+      {
+        "position": 27,
+        "id": 6553976921,
+        "name": "テレビリモコンユニバーサルアプリ"
+      },
+      {
+        "position": 28,
+        "id": 1453357489,
+        "name": "UCHITAS（ウチタス）- スマートホームアプリ"
+      },
+      {
+        "position": 29,
+        "id": 1539419805,
+        "name": "TV Remote - テレビリモコンアプリ"
+      },
+      {
+        "position": 30,
+        "id": 6770344416,
+        "name": "Hey: ユニバーサル テレビリモコン"
+      },
+      {
+        "position": 31,
+        "id": 6461419341,
+        "name": "RemoTV: テレビリモコン"
+      },
+      {
+        "position": 32,
+        "id": 6755102371,
+        "name": "テレビリモコン - ユニバーサルテレビ"
+      },
+      {
+        "position": 33,
+        "id": 6471832239,
+        "name": "Remote for Sаmsung・サムスンテレビリモコン"
+      },
+      {
+        "position": 34,
+        "id": 6478119018,
+        "name": "テレビリモコン・TV Remote Control App"
+      },
+      {
+        "position": 35,
+        "id": 1609452263,
+        "name": "テレビリモコン +"
+      },
+      {
+        "position": 36,
+        "id": 6443551368,
+        "name": "テレビリモコン - りもこん テレビ"
+      },
+      {
+        "position": 37,
+        "id": 6667110503,
+        "name": "シャオミ テレビリモコン・MI TV"
+      },
+      {
+        "position": 38,
+        "id": 1439422220,
+        "name": "テレビ用ユニバーサルリモコン"
+      },
+      {
+        "position": 39,
+        "id": 6761085288,
+        "name": "Telby: テレビリモコン"
+      },
+      {
+        "position": 40,
+        "id": 1447773150,
+        "name": "リモコン TV"
+      },
+      {
+        "position": 41,
+        "id": 6741801805,
+        "name": "AFS・テレビリモコン"
+      },
+      {
+        "position": 42,
+        "id": 991626968,
+        "name": "Smartify：LG TV のリモコン"
+      },
+      {
+        "position": 43,
+        "id": 989846299,
+        "name": "スマートテレビ  - リモコン"
+      },
+      {
+        "position": 44,
+        "id": 6818390073,
+        "name": "テレビリモコン（TCL対応）"
+      },
+      {
+        "position": 45,
+        "id": 1665947921,
+        "name": "ユニバーサルテレビリモコン & TV キャスト"
+      },
+      {
+        "position": 46,
+        "id": 1527843569,
+        "name": "テレビリモコン - りもこんテレビ -  テレビのリモコン"
+      },
+      {
+        "position": 47,
+        "id": 6508171029,
+        "name": "テレビリモコン · Mando"
+      },
+      {
+        "position": 48,
+        "id": 6479286970,
+        "name": "テレビリモコンアプリ： LG TV 用"
+      },
+      {
+        "position": 49,
+        "id": 6503682820,
+        "name": "テレビリモコン - Flicky"
+      },
+      {
+        "position": 50,
+        "id": 1266484060,
+        "name": "VideoCast: Chromecast＆テレビ"
+      },
+      {
+        "position": 51,
+        "id": 6766407221,
+        "name": "テレビリモコン - 万能™"
+      },
+      {
+        "position": 52,
+        "id": 6749434366,
+        "name": "スマート用万能リモコン - テレビリモコン,リモコンOh"
+      },
+      {
+        "position": 53,
+        "id": 1191735653,
+        "name": "MBテレビ番組が見放題：ニュース視聴&見逃しドラマ"
+      },
+      {
+        "position": 54,
+        "id": 6740181038,
+        "name": "テレビリモコンlg"
+      },
+      {
+        "position": 55,
+        "id": 6758043671,
+        "name": "ユニバーサル テレビリモコン ー TV Remote"
+      },
+      {
+        "position": 56,
+        "id": 6472174351,
+        "name": "TV ユニバーサル テレビリモコン -  リモコンアプリ"
+      },
+      {
+        "position": 57,
+        "id": 1118815660,
+        "name": "LGスマートテレビ用スマートリモコン"
+      },
+      {
+        "position": 58,
+        "id": 6476985447,
+        "name": "テレビリモコン：スマホで万能スマートTV操作"
+      },
+      {
+        "position": 59,
+        "id": 6756195790,
+        "name": "テレビリモコン - Clicker"
+      },
+      {
+        "position": 60,
+        "id": 6808760119,
+        "name": "テレビリモコン アプリ・汎用スマートTV操作"
+      },
+      {
+        "position": 61,
+        "id": 6800369427,
+        "name": "NoRemote: テレビリモコン"
+      },
+      {
+        "position": 62,
+        "id": 1492122256,
+        "name": "ユニバーサル TV リモコン."
+      },
+      {
+        "position": 63,
+        "id": 6788550028,
+        "name": "Zap：テレビリモコン"
+      },
+      {
+        "position": 64,
+        "id": 6759782192,
+        "name": "Hey Remote: テレビリモコン"
+      },
+      {
+        "position": 65,
+        "id": 6739709491,
+        "name": "汎用テレビリモコン | テレビを制御す"
+      },
+      {
+        "position": 66,
+        "id": 6615068726,
+        "name": "Roku ® 対応テレビリモコン"
+      },
+      {
+        "position": 67,
+        "id": 6475720048,
+        "name": "テレビリモコン - リモコン for TV Smart"
+      },
+      {
+        "position": 68,
+        "id": 6764296772,
+        "name": "テレビリモコン：WiFiと画面共有"
+      },
+      {
+        "position": 69,
+        "id": 6477382010,
+        "name": "ユニバーサルリモコン スマートTVとミラーリング・iMote"
+      },
+      {
+        "position": 70,
+        "id": 6503810233,
+        "name": "テレビリモコンアプリ： Roku TV 用"
+      },
+      {
+        "position": 71,
+        "id": 6762252310,
+        "name": "テレビリモコン：スマート万能操作"
+      },
+      {
+        "position": 72,
+        "id": 6754206812,
+        "name": "テレビリモコン・スマートTV操作 – TVee"
+      },
+      {
+        "position": 73,
+        "id": 6469784774,
+        "name": "スマートテレビ用リモコンアプリ"
+      },
+      {
+        "position": 74,
+        "id": 6834239830,
+        "name": "テレビリモコン - 1001 TVs"
+      },
+      {
+        "position": 75,
+        "id": 746894884,
+        "name": "Google TV: 映画やテレビを観る"
+      },
+      {
+        "position": 76,
+        "id": 6736831241,
+        "name": "テレビリモコン ｜ LG Toshiba Sony"
+      },
+      {
+        "position": 77,
+        "id": 6819027703,
+        "name": "NoStrings: テレビリモコン"
+      },
+      {
+        "position": 78,
+        "id": 6749225248,
+        "name": "AnyTV リモコン: 汎用スマートテレビ・WiFi操作"
+      },
+      {
+        "position": 79,
+        "id": 6761379839,
+        "name": "テレビリモコン · スマート"
+      },
+      {
+        "position": 80,
+        "id": 6741684737,
+        "name": "TV キャスト & テレビリモコンアプリ & IPTV"
+      },
+      {
+        "position": 81,
+        "id": 6444097595,
+        "name": "MagicMote : テレビリモコン"
+      },
+      {
+        "position": 82,
+        "id": 6752670850,
+        "name": "Tivi: テレビリモコン 万能アプリ"
+      },
+      {
+        "position": 83,
+        "id": 1614904513,
+        "name": "テレビ用リモコン ++"
+      },
+      {
+        "position": 84,
+        "id": 1552392794,
+        "name": "スクリーンミラーリング: テレビリモコン TV Remote"
+      },
+      {
+        "position": 85,
+        "id": 6504182653,
+        "name": "UniRemote: テレビリモコン－スマートコントロール"
+      },
+      {
+        "position": 86,
+        "id": 6797069228,
+        "name": "Zapp: テレビリモコン・リモコンアプリ"
+      },
+      {
+        "position": 87,
+        "id": 6526117592,
+        "name": "ユニバーサルTVリモコン : スマートテレビコントロール"
+      },
+      {
+        "position": 88,
+        "id": 6759647565,
+        "name": "テレビリモコン ソニー・パナソニック対応"
+      },
+      {
+        "position": 89,
+        "id": 1570275114,
+        "name": "スマートテレビ用リモコン"
+      },
+      {
+        "position": 90,
+        "id": 6478955396,
+        "name": "webOS対応スマートテレビ用リモコン"
+      },
+      {
+        "position": 91,
+        "id": 680819774,
+        "name": "Google Home"
+      },
+      {
+        "position": 92,
+        "id": 398128018,
+        "name": "TSUTAYA DISCAS -アニメ/ドラマ/映画/音楽"
+      },
+      {
+        "position": 93,
+        "id": 6755592247,
+        "name": "テレビリモコン - スマートテレビ ТV リモコン"
+      },
+      {
+        "position": 94,
+        "id": 6837579723,
+        "name": "Remora: テレビ リモコン アプリ"
+      },
+      {
+        "position": 95,
+        "id": 6752387108,
+        "name": "テレビリモコンアプリ・Ivy"
+      },
+      {
+        "position": 96,
+        "id": 6756125999,
+        "name": "テレビリモコン＆画面ミラーリング"
+      },
+      {
+        "position": 97,
+        "id": 6754624090,
+        "name": "テレビリモコン：TVコントローラー"
+      },
+      {
+        "position": 98,
+        "id": 1332285917,
+        "name": "Z-remo"
+      },
+      {
+        "position": 99,
+        "id": 6820168077,
+        "name": "Rimut：テレビリモコン"
+      },
+      {
+        "position": 100,
+        "id": 6759070101,
+        "name": "テレビリモコン：TV汎用操作"
+      },
+      {
+        "position": 101,
+        "id": 799183241,
+        "name": "RZハイブリッドリモ"
+      },
+      {
+        "position": 102,
+        "id": 6758497668,
+        "name": "テレビリモコン：RemoFlick"
+      },
+      {
+        "position": 103,
+        "id": 6738902375,
+        "name": "ファイヤースティック リモコン Fire TV Stick"
+      },
+      {
+        "position": 104,
+        "id": 6837849830,
+        "name": "テレビリモコン: Tapzy"
+      },
+      {
+        "position": 105,
+        "id": 6746798716,
+        "name": "TCL テレビリモコン: リモコンアプリ"
+      },
+      {
+        "position": 106,
+        "id": 6751764227,
+        "name": "万能テレビリモコン・TV Remote"
+      },
+      {
+        "position": 107,
+        "id": 6837616353,
+        "name": "Remote-IO: 万能テレビリモコン"
+      },
+      {
+        "position": 108,
+        "id": 6446478390,
+        "name": "テレビリモコンアプリ TV Remote Control"
+      },
+      {
+        "position": 109,
+        "id": 6469695903,
+        "name": "テレビ用リモコン ー スマ ー トテレビを制御する ー 簡単"
+      },
+      {
+        "position": 110,
+        "id": 6838240588,
+        "name": "リモコンいらず：テレビもエアコンも"
+      },
+      {
+        "position": 111,
+        "id": 1456205747,
+        "name": "Uni TV Remote"
+      },
+      {
+        "position": 112,
+        "id": 6444176737,
+        "name": "Chromecast・キャストくろーむきゃすと"
+      },
+      {
+        "position": 113,
+        "id": 760661078,
+        "name": "TV Assist"
+      },
+      {
+        "position": 114,
+        "id": 6745617505,
+        "name": "テレビ操作用スマートユニバーサルリモコン"
+      },
+      {
+        "position": 115,
+        "id": 6670310164,
+        "name": "テレビリモコン汎用"
+      },
+      {
+        "position": 116,
+        "id": 6745546254,
+        "name": "TVリモコン+:ユニバーサル"
+      },
+      {
+        "position": 117,
+        "id": 6822364165,
+        "name": "Telzo: テレビ用リモコン"
+      },
+      {
+        "position": 118,
+        "id": 1416399829,
+        "name": "ドコモテレビターミナルアプリ"
+      },
+      {
+        "position": 119,
+        "id": 6797008857,
+        "name": "テレビリモコン - 汎用 TV リモコンアプリ"
+      },
+      {
+        "position": 120,
+        "id": 6755586655,
+        "name": "Airemote: テレビリモコン"
+      },
+      {
+        "position": 121,
+        "id": 6843037803,
+        "name": "GoRemote: テレビリモコン 広告なし"
+      },
+      {
+        "position": 122,
+        "id": 6738310918,
+        "name": "TV Remote - テレビリモコン"
+      },
+      {
+        "position": 123,
+        "id": 6809052080,
+        "name": "ChannelHop: テレビリモコン"
+      },
+      {
+        "position": 124,
+        "id": 6794738882,
+        "name": "リモコン スマートTV"
+      },
+      {
+        "position": 125,
+        "id": 6826647014,
+        "name": "Vymote: テレビリモコン・スマホで万能リモコン"
+      },
+      {
+        "position": 126,
+        "id": 6748647433,
+        "name": "テレビリモコン Pro"
+      },
+      {
+        "position": 127,
+        "id": 1193531669,
+        "name": "Nature Home"
+      },
+      {
+        "position": 128,
+        "id": 6504385311,
+        "name": "Rolu：テレビリモコン"
+      },
+      {
+        "position": 129,
+        "id": 6805628220,
+        "name": "Universal: テレビ リモコン アプリ"
+      },
+      {
+        "position": 130,
+        "id": 6748286395,
+        "name": "ユニバーサルテレビリモコン +"
+      },
+      {
+        "position": 131,
+        "id": 1640058630,
+        "name": "エルジー製テレビのリモコン"
+      },
+      {
+        "position": 132,
+        "id": 6796473847,
+        "name": "Google TV用スマートリモコン"
+      },
+      {
+        "position": 133,
+        "id": 1668755298,
+        "name": "Remote for Android TV"
+      },
+      {
+        "position": 134,
+        "id": 896842572,
+        "name": "LGee : TV Remote"
+      },
+      {
+        "position": 135,
+        "id": 6794905746,
+        "name": "テレビリモコン & リモコンアプリ for Android"
+      },
+      {
+        "position": 136,
+        "id": 1467153102,
+        "name": "エアコンユニバーサルリモコンWIFI"
+      },
+      {
+        "position": 137,
+        "id": 1174078549,
+        "name": "Apple TV"
+      },
+      {
+        "position": 138,
+        "id": 6667106246,
+        "name": "iTV Remote: 万能リモコン"
+      },
+      {
+        "position": 139,
+        "id": 6751969364,
+        "name": "Couchpad: テレビリモコン"
+      },
+      {
+        "position": 140,
+        "id": 545519333,
+        "name": "Amazon Prime Video"
+      },
+      {
+        "position": 141,
+        "id": 1564842607,
+        "name": "ユニバーサル テレビ リモコン TV WiFi"
+      },
+      {
+        "position": 142,
+        "id": 6827164196,
+        "name": "Remmo: スマートテレビ リモコン"
+      },
+      {
+        "position": 143,
+        "id": 6816727652,
+        "name": "テレビリモコン ユニバーサル リモート"
+      },
+      {
+        "position": 144,
+        "id": 6755671893,
+        "name": "TVRemoteX: 万能テレビリモコン"
+      },
+      {
+        "position": 145,
+        "id": 6789307679,
+        "name": "Hisense Smart TV リモコン"
+      },
+      {
+        "position": 146,
+        "id": 6474549094,
+        "name": "SonLink: Wi-Fi TV Remote"
+      },
+      {
+        "position": 147,
+        "id": 6739773815,
+        "name": "リモコン アプリ - テレビリモコン - りもこん テレビ"
+      },
+      {
+        "position": 148,
+        "id": 6841501117,
+        "name": "Mi Remote: テレビリモコン"
+      },
+      {
+        "position": 149,
+        "id": 6746754256,
+        "name": "リモコン アプリ: TV Remote"
+      },
+      {
+        "position": 150,
+        "id": 6743923997,
+        "name": "Roku テレビのリモコン, TV Remote"
+      },
+      {
+        "position": 151,
+        "id": 6757210092,
+        "name": "携帯電話の万能リモコン-スマートテレビのリモコン&スクリーン"
+      },
+      {
+        "position": 152,
+        "id": 6747942719,
+        "name": "テレビリモコン ►"
+      },
+      {
+        "position": 153,
+        "id": 6742489849,
+        "name": "すべてのテレビリモコン"
+      },
+      {
+        "position": 154,
+        "id": 623735302,
+        "name": "iPlayTo - Media Cast"
+      },
+      {
+        "position": 155,
+        "id": 1621229655,
+        "name": "Sony | BRAVIA Connect"
+      },
+      {
+        "position": 156,
+        "id": 6747186280,
+        "name": "LGテレビリモコン"
+      },
+      {
+        "position": 157,
+        "id": 6760189576,
+        "name": "テレビリモコン シャープ リモコン - リモコンアプリ"
+      },
+      {
+        "position": 158,
+        "id": 6504771440,
+        "name": "Remote For Samsung TV - リモコン"
+      },
+      {
+        "position": 159,
+        "id": 969847212,
+        "name": "SamMote：テレビ用リモコン"
+      },
+      {
+        "position": 160,
+        "id": 6760300356,
+        "name": "Any TV: リモコン"
+      },
+      {
+        "position": 161,
+        "id": 6737787477,
+        "name": "Remoto：テレビ用リモコン"
+      },
+      {
+        "position": 162,
+        "id": 1572661608,
+        "name": "用テレビリモコン"
+      },
+      {
+        "position": 163,
+        "id": 6478630710,
+        "name": "Roku TV リモコン・Remote Control"
+      },
+      {
+        "position": 164,
+        "id": 6444344448,
+        "name": "TV Cast - Chromecast・テレビ"
+      },
+      {
+        "position": 165,
+        "id": 1608444598,
+        "name": "smaliaスマートリモコン"
+      },
+      {
+        "position": 166,
+        "id": 6751887174,
+        "name": "万能リモコンアプリ｜エアコン・テレビ・WiFi・AI家電操作"
+      },
+      {
+        "position": 167,
+        "id": 517865146,
+        "name": "REAL Remote"
+      },
+      {
+        "position": 168,
+        "id": 6514320458,
+        "name": "TV Remote TCL"
+      },
+      {
+        "position": 169,
+        "id": 6738651517,
+        "name": "サムスン用 リモコン：Smart Hub"
+      },
+      {
+        "position": 170,
+        "id": 6799944949,
+        "name": "Vetrio: テレビリモコン"
+      },
+      {
+        "position": 171,
+        "id": 1280881523,
+        "name": "どこでもディーガ"
+      },
+      {
+        "position": 172,
+        "id": 6832375861,
+        "name": "Remoto: 汎用テレビリモコン"
+      },
+      {
+        "position": 173,
+        "id": 6818198132,
+        "name": "TV Remotely: テレビリモコン"
+      },
+      {
+        "position": 174,
+        "id": 6502294224,
+        "name": "TV Remote - リモコン"
+      },
+      {
+        "position": 175,
+        "id": 1631564230,
+        "name": "Universal Remote | Smart TV"
+      },
+      {
+        "position": 176,
+        "id": 1574388860,
+        "name": "Sony ソニー Bravia TV リモコン"
+      },
+      {
+        "position": 177,
+        "id": 6477236002,
+        "name": "ユニバーサルTVリモコン — Tapr"
+      },
+      {
+        "position": 178,
+        "id": 6739025871,
+        "name": "TV Remote: リモコン"
+      },
+      {
+        "position": 179,
+        "id": 6760010755,
+        "name": "HomeKit対応リモコン - スマートホーム"
+      },
+      {
+        "position": 180,
+        "id": 1458584184,
+        "name": "スマホdeレグザ"
+      },
+      {
+        "position": 181,
+        "id": 6758618716,
+        "name": "テレビリモコン - TV Buddy"
+      },
+      {
+        "position": 182,
+        "id": 6740245220,
+        "name": "ユニバーサル テレビリモコン 音声操作"
+      },
+      {
+        "position": 183,
+        "id": 6813064287,
+        "name": "TV Remote: Smart TV"
+      },
+      {
+        "position": 184,
+        "id": 1449395090,
+        "name": "スマート万能リモコン"
+      },
+      {
+        "position": 185,
+        "id": 949323340,
+        "name": "torne® mobile"
+      },
+      {
+        "position": 186,
+        "id": 6748352059,
+        "name": "エアコンかんたん操作アプリ"
+      },
+      {
+        "position": 187,
+        "id": 6736705175,
+        "name": "ユニバーサルTVリモコンアプリ"
+      },
+      {
+        "position": 188,
+        "id": 6747775334,
+        "name": "スマートTVリモコン: WiFi操作"
+      },
+      {
+        "position": 189,
+        "id": 6470928223,
+        "name": "Stick - Remote Control For TV"
+      },
+      {
+        "position": 190,
+        "id": 1600048629,
+        "name": "TVリモコン"
+      }
+    ]
+  }
+}

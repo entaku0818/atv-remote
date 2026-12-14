@@ -1,0 +1,33 @@
+{
+  "observed_at": "2026-12-14T15:02:04.737972+00:00",
+  "method": "Chrome native CUA / authenticated existing ASC session",
+  "app_id": "6831694414",
+  "bundle_id": "com.entaku.pocketremote",
+  "version": "1.0.2",
+  "version_ui_state": "配信準備完了",
+  "name_before": "ポケットリモコン",
+  "subtitle": "リモコンを無くしてしまったあなたに",
+  "name_field_disabled": true,
+  "save_button_visually_disabled": true,
+  "notice": "アプリの名前、カテゴリ、またはプライバシーポリシーを変更する場合は、新規アプリバージョンを作成してください。その他すべての変更は即座に反映されます。",
+  "review_submissions": [
+    {
+      "version": "1.0.2",
+      "state": "審査完了"
+    },
+    {
+      "version": "1.0.1",
+      "state": "審査完了"
+    },
+    {
+      "version": "1.0.0",
+      "state": "審査完了"
+    }
+  ],
+  "asc_saved": false,
+  "asc_modified": false,
+  "new_version_created": false,
+  "submitted": false,
+  "published": false,
+  "local_name_after": "ポケットリモコン - Google TV用"
+}

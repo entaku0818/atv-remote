@@ -1,0 +1,400 @@
+{
+  "app": {
+    "id": "ef5cd213-92da-400b-ab32-5d64dc3d481d",
+    "name": "ポケットリモコン",
+    "bundle_id": "com.entaku.pocketremote",
+    "platform": "ios",
+    "store_url": "https://apps.apple.com/jp/app/%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%AA%E3%83%A2%E3%82%B3%E3%83%B3/id6831694414?uo=4"
+  },
+  "fetched_at": "2026-12-14T14:50:38.842045+00:00",
+  "keywords": [
+    {
+      "id": "eb6f8336-f380-4de7-b882-382d502ddc91",
+      "app_id": "ef5cd213-92da-400b-ab32-5d64dc3d481d",
+      "keyword": "google tv リモコン",
+      "country": "JP",
+      "source": "manual",
+      "created_at": "2026-11-29T15:11:58.53109Z"
+    },
+    {
+      "id": "125d9a4e-85be-4c45-b4ca-46bc5ece86e9",
+      "app_id": "ef5cd213-92da-400b-ab32-5d64dc3d481d",
+      "keyword": "android tv リモコン",
+      "country": "JP",
+      "source": "manual",
+      "created_at": "2026-11-29T15:11:33.870859Z"
+    },
+    {
+      "id": "6ce85efb-67d2-4dd8-9a43-948743029aad",
+      "app_id": "ef5cd213-92da-400b-ab32-5d64dc3d481d",
+      "keyword": "テレビ リモコン",
+      "country": "JP",
+      "source": "manual",
+      "created_at": "2026-11-29T15:10:59.170641Z"
+    }
+  ],
+  "ranks": [
+    {
+      "keyword_id": "125d9a4e-85be-4c45-b4ca-46bc5ece86e9",
+      "keyword": "android tv リモコン",
+      "country": "JP",
+      "current_rank": null,
+      "previous_rank": null,
+      "change": null
+    },
+    {
+      "keyword_id": "eb6f8336-f380-4de7-b882-382d502ddc91",
+      "keyword": "google tv リモコン",
+      "country": "JP",
+      "current_rank": 114,
+      "previous_rank": 108,
+      "change": -6
+    },
+    {
+      "keyword_id": "6ce85efb-67d2-4dd8-9a43-948743029aad",
+      "keyword": "テレビ リモコン",
+      "country": "JP",
+      "current_rank": null,
+      "previous_rank": null,
+      "change": null
+    }
+  ],
+  "history": [
+    {
+      "id": "719d3cc0-0f52-4fa5-af50-166e71c829a9",
+      "keyword_id": "eb6f8336-f380-4de7-b882-382d502ddc91",
+      "rank": 114,
+      "recorded_at": "2026-12-14T14:49:43.09982Z",
+      "keyword": "google tv リモコン",
+      "country": "JP"
+    },
+    {
+      "id": "22c4dbed-943e-4d0d-95d7-6240fb8a0fbd",
+      "keyword_id": "125d9a4e-85be-4c45-b4ca-46bc5ece86e9",
+      "rank": null,
+      "recorded_at": "2026-12-14T14:49:43.0939Z",
+      "keyword": "android tv リモコン",
+      "country": "JP"
+    },
+    {
+      "id": "b4b657d0-015d-41fd-8b53-4ee57d362e3c",
+      "keyword_id": "6ce85efb-67d2-4dd8-9a43-948743029aad",
+      "rank": null,
+      "recorded_at": "2026-12-14T14:49:43.015194Z",
+      "keyword": "テレビ リモコン",
+      "country": "JP"
+    },
+    {
+      "id": "9f8c4f15-92a8-4808-b70a-9a3ce131e95b",
+      "keyword_id": "6ce85efb-67d2-4dd8-9a43-948743029aad",
+      "rank": null,
+      "recorded_at": "2026-12-13T11:27:48.84143Z",
+      "keyword": "テレビ リモコン",
+      "country": "JP"
+    },
+    {
+      "id": "419d0df0-10df-43bf-b5c7-0a47ede75f37",
+      "keyword_id": "eb6f8336-f380-4de7-b882-382d502ddc91",
+      "rank": 108,
+      "recorded_at": "2026-12-13T11:27:42.827588Z",
+      "keyword": "google tv リモコン",
+      "country": "JP"
+    },
+    {
+      "id": "1253bf02-2988-4445-ba14-60581b655234",
+      "keyword_id": "125d9a4e-85be-4c45-b4ca-46bc5ece86e9",
+      "rank": null,
+      "recorded_at": "2026-12-13T11:27:39.836169Z",
+      "keyword": "android tv リモコン",
+      "country": "JP"
+    },
+    {
+      "id": "be6458e7-4aed-4b14-8ce5-9c9ae8ded16c",
+      "keyword_id": "6ce85efb-67d2-4dd8-9a43-948743029aad",
+      "rank": null,
+      "recorded_at": "2026-12-12T13:36:59.855301Z",
+      "keyword": "テレビ リモコン",
+      "country": "JP"
+    },
+    {
+      "id": "7607424f-0199-44d0-ad7f-b002725b2cb1",
+      "keyword_id": "eb6f8336-f380-4de7-b882-382d502ddc91",
+      "rank": 108,
+      "recorded_at": "2026-12-12T13:36:55.368756Z",
+      "keyword": "google tv リモコン",
+      "country": "JP"
+    },
+    {
+      "id": "36ba7e84-2913-4c84-812a-05600f684a79",
+      "keyword_id": "125d9a4e-85be-4c45-b4ca-46bc5ece86e9",
+      "rank": null,
+      "recorded_at": "2026-12-12T13:36:41.981313Z",
+      "keyword": "android tv リモコン",
+      "country": "JP"
+    },
+    {
+      "id": "c664ef3d-0d81-4e29-9b0d-68448a0f2a5f",
+      "keyword_id": "6ce85efb-67d2-4dd8-9a43-948743029aad",
+      "rank": null,
+      "recorded_at": "2026-12-11T13:33:50.022482Z",
+      "keyword": "テレビ リモコン",
+      "country": "JP"
+    },
+    {
+      "id": "97a764cd-588d-4586-ac9d-74b3dace2c9b",
+      "keyword_id": "125d9a4e-85be-4c45-b4ca-46bc5ece86e9",
+      "rank": null,
+      "recorded_at": "2026-12-11T13:33:43.974745Z",
+      "keyword": "android tv リモコン",
+      "country": "JP"
+    },
+    {
+      "id": "cf343fa0-2f65-4f0f-918b-f3942b615412",
+      "keyword_id": "eb6f8336-f380-4de7-b882-382d502ddc91",
+      "rank": 110,
+      "recorded_at": "2026-12-11T13:33:40.949475Z",
+      "keyword": "google tv リモコン",
+      "country": "JP"
+    },
+    {
+      "id": "3c1adc71-fa0f-418a-92f1-64458c1976d8",
+      "keyword_id": "6ce85efb-67d2-4dd8-9a43-948743029aad",
+      "rank": null,
+      "recorded_at": "2026-12-10T12:50:16.555898Z",
+      "keyword": "テレビ リモコン",
+      "country": "JP"
+    },
+    {
+      "id": "94b48a18-0272-4702-8936-e549d412bf4d",
+      "keyword_id": "125d9a4e-85be-4c45-b4ca-46bc5ece86e9",
+      "rank": null,
+      "recorded_at": "2026-12-10T12:50:10.550555Z",
+      "keyword": "android tv リモコン",
+      "country": "JP"
+    },
+    {
+      "id": "4de12c0f-16b7-4d9c-8765-8405e090bae9",
+      "keyword_id": "eb6f8336-f380-4de7-b882-382d502ddc91",
+      "rank": 105,
+      "recorded_at": "2026-12-10T12:49:49.572029Z",
+      "keyword": "google tv リモコン",
+      "country": "JP"
+    },
+    {
+      "id": "c290ee01-5f39-4459-902d-53ff14070775",
+      "keyword_id": "6ce85efb-67d2-4dd8-9a43-948743029aad",
+      "rank": null,
+      "recorded_at": "2026-12-09T09:25:28.669108Z",
+      "keyword": "テレビ リモコン",
+      "country": "JP"
+    },
+    {
+      "id": "952027f1-7efd-4364-95e6-09470bc6bd0f",
+      "keyword_id": "125d9a4e-85be-4c45-b4ca-46bc5ece86e9",
+      "rank": null,
+      "recorded_at": "2026-12-09T09:25:25.67838Z",
+      "keyword": "android tv リモコン",
+      "country": "JP"
+    },
+    {
+      "id": "dcd8085c-73d6-495b-ab84-6bafba9ffd8b",
+      "keyword_id": "eb6f8336-f380-4de7-b882-382d502ddc91",
+      "rank": 107,
+      "recorded_at": "2026-12-09T09:25:22.665397Z",
+      "keyword": "google tv リモコン",
+      "country": "JP"
+    },
+    {
+      "id": "79440a9a-fef2-4e3f-860e-71d594f49fd3",
+      "keyword_id": "6ce85efb-67d2-4dd8-9a43-948743029aad",
+      "rank": null,
+      "recorded_at": "2026-12-08T09:46:04.939896Z",
+      "keyword": "テレビ リモコン",
+      "country": "JP"
+    },
+    {
+      "id": "1a584738-b549-40f7-b660-66fb33b884c5",
+      "keyword_id": "125d9a4e-85be-4c45-b4ca-46bc5ece86e9",
+      "rank": null,
+      "recorded_at": "2026-12-08T09:45:55.536724Z",
+      "keyword": "android tv リモコン",
+      "country": "JP"
+    },
+    {
+      "id": "ec9885a4-1c05-47a4-a8dc-d7c52e91b0b0",
+      "keyword_id": "eb6f8336-f380-4de7-b882-382d502ddc91",
+      "rank": 107,
+      "recorded_at": "2026-12-08T09:45:48.061237Z",
+      "keyword": "google tv リモコン",
+      "country": "JP"
+    },
+    {
+      "id": "b5d94928-f254-47f9-884a-61ec6d8c807b",
+      "keyword_id": "6ce85efb-67d2-4dd8-9a43-948743029aad",
+      "rank": null,
+      "recorded_at": "2026-12-07T14:32:53.277023Z",
+      "keyword": "テレビ リモコン",
+      "country": "JP"
+    },
+    {
+      "id": "e0430679-4ed2-4cbe-9358-3d9ee69ab735",
+      "keyword_id": "eb6f8336-f380-4de7-b882-382d502ddc91",
+      "rank": 105,
+      "recorded_at": "2026-12-07T14:32:53.208228Z",
+      "keyword": "google tv リモコン",
+      "country": "JP"
+    },
+    {
+      "id": "9ed2d320-0500-4172-ac80-277d91f085e6",
+      "keyword_id": "125d9a4e-85be-4c45-b4ca-46bc5ece86e9",
+      "rank": null,
+      "recorded_at": "2026-12-07T14:32:53.196848Z",
+      "keyword": "android tv リモコン",
+      "country": "JP"
+    },
+    {
+      "id": "845b2831-50c3-4a93-8e5b-c29de1ad768c",
+      "keyword_id": "6ce85efb-67d2-4dd8-9a43-948743029aad",
+      "rank": null,
+      "recorded_at": "2026-12-06T14:58:01.441688Z",
+      "keyword": "テレビ リモコン",
+      "country": "JP"
+    },
+    {
+      "id": "c9da3585-5ecc-4621-b2b9-4e4f10245b7a",
+      "keyword_id": "125d9a4e-85be-4c45-b4ca-46bc5ece86e9",
+      "rank": null,
+      "recorded_at": "2026-12-06T14:58:01.418279Z",
+      "keyword": "android tv リモコン",
+      "country": "JP"
+    },
+    {
+      "id": "096bbbd7-fa27-4b62-bc2a-9897bd048303",
+      "keyword_id": "eb6f8336-f380-4de7-b882-382d502ddc91",
+      "rank": 106,
+      "recorded_at": "2026-12-06T14:58:01.384129Z",
+      "keyword": "google tv リモコン",
+      "country": "JP"
+    },
+    {
+      "id": "e799de95-4cb9-4553-8c07-07b2011a51de",
+      "keyword_id": "6ce85efb-67d2-4dd8-9a43-948743029aad",
+      "rank": null,
+      "recorded_at": "2026-12-05T05:51:35.104478Z",
+      "keyword": "テレビ リモコン",
+      "country": "JP"
+    },
+    {
+      "id": "78073626-469a-4e7c-93ef-eed5052d9423",
+      "keyword_id": "125d9a4e-85be-4c45-b4ca-46bc5ece86e9",
+      "rank": null,
+      "recorded_at": "2026-12-05T05:49:04.726733Z",
+      "keyword": "android tv リモコン",
+      "country": "JP"
+    },
+    {
+      "id": "7e91b5d5-18d0-4872-8f85-988bf8bed25c",
+      "keyword_id": "eb6f8336-f380-4de7-b882-382d502ddc91",
+      "rank": 106,
+      "recorded_at": "2026-12-05T05:48:45.879173Z",
+      "keyword": "google tv リモコン",
+      "country": "JP"
+    },
+    {
+      "id": "154037e5-3bea-4443-a691-154b53e0c152",
+      "keyword_id": "6ce85efb-67d2-4dd8-9a43-948743029aad",
+      "rank": null,
+      "recorded_at": "2026-12-04T12:41:42.625487Z",
+      "keyword": "テレビ リモコン",
+      "country": "JP"
+    },
+    {
+      "id": "9a090a37-cc26-4a04-b37e-7d4d9a8a19ca",
+      "keyword_id": "125d9a4e-85be-4c45-b4ca-46bc5ece86e9",
+      "rank": null,
+      "recorded_at": "2026-12-04T12:41:36.631513Z",
+      "keyword": "android tv リモコン",
+      "country": "JP"
+    },
+    {
+      "id": "8cc2fc39-f444-46c8-b8f0-338ae267b740",
+      "keyword_id": "eb6f8336-f380-4de7-b882-382d502ddc91",
+      "rank": 92,
+      "recorded_at": "2026-12-04T12:41:30.617981Z",
+      "keyword": "google tv リモコン",
+      "country": "JP"
+    },
+    {
+      "id": "fd264c3d-f49c-45e8-8049-f7711ddaf327",
+      "keyword_id": "6ce85efb-67d2-4dd8-9a43-948743029aad",
+      "rank": null,
+      "recorded_at": "2026-12-03T14:19:48.802613Z",
+      "keyword": "テレビ リモコン",
+      "country": "JP"
+    },
+    {
+      "id": "20ed7660-3d35-4709-a9c1-86a8a7b6c028",
+      "keyword_id": "125d9a4e-85be-4c45-b4ca-46bc5ece86e9",
+      "rank": null,
+      "recorded_at": "2026-12-03T14:19:48.80121Z",
+      "keyword": "android tv リモコン",
+      "country": "JP"
+    },
+    {
+      "id": "a5b770b9-ccfb-4bd9-9cd6-caac946eb411",
+      "keyword_id": "eb6f8336-f380-4de7-b882-382d502ddc91",
+      "rank": 90,
+      "recorded_at": "2026-12-03T14:19:48.749271Z",
+      "keyword": "google tv リモコン",
+      "country": "JP"
+    },
+    {
+      "id": "a343eab9-bddb-462e-8d0e-a9a79b38a1ac",
+      "keyword_id": "eb6f8336-f380-4de7-b882-382d502ddc91",
+      "rank": 93,
+      "recorded_at": "2026-12-01T15:51:40.913901Z",
+      "keyword": "google tv リモコン",
+      "country": "JP"
+    },
+    {
+      "id": "a8f2b080-990d-4060-b46e-f6a520c5eb3a",
+      "keyword_id": "6ce85efb-67d2-4dd8-9a43-948743029aad",
+      "rank": null,
+      "recorded_at": "2026-12-01T15:51:40.899887Z",
+      "keyword": "テレビ リモコン",
+      "country": "JP"
+    },
+    {
+      "id": "5c6e49a0-ac37-49bd-8263-3cbc6f94d151",
+      "keyword_id": "125d9a4e-85be-4c45-b4ca-46bc5ece86e9",
+      "rank": null,
+      "recorded_at": "2026-12-01T15:51:40.898462Z",
+      "keyword": "android tv リモコン",
+      "country": "JP"
+    },
+    {
+      "id": "3b0abaab-416a-412c-923d-5055582e8af8",
+      "keyword_id": "6ce85efb-67d2-4dd8-9a43-948743029aad",
+      "rank": null,
+      "recorded_at": "2026-12-01T14:13:26.624407Z",
+      "keyword": "テレビ リモコン",
+      "country": "JP"
+    },
+    {
+      "id": "516158f0-21b0-4040-8d8f-9bc55106e504",
+      "keyword_id": "eb6f8336-f380-4de7-b882-382d502ddc91",
+      "rank": 93,
+      "recorded_at": "2026-12-01T14:13:26.532997Z",
+      "keyword": "google tv リモコン",
+      "country": "JP"
+    },
+    {
+      "id": "e3ab7fee-fd9d-4ea1-8eb5-e8d1a6856198",
+      "keyword_id": "125d9a4e-85be-4c45-b4ca-46bc5ece86e9",
+      "rank": null,
+      "recorded_at": "2026-12-01T14:13:26.52726Z",
+      "keyword": "android tv リモコン",
+      "country": "JP"
+    }
+  ]
+}
