@@ -1,0 +1,18 @@
+{
+  "before": {
+    "locale": "ja",
+    "name": "ポケットリモコン",
+    "subtitle": "リモコンを無くしてしまったあなたに",
+    "privacyPolicyUrl": "https://github.com/entaku0818/atv-remote/blob/main/docs/release/privacy-ja.md",
+    "privacyChoicesUrl": null,
+    "privacyPolicyText": null
+  },
+  "after": {
+    "locale": "ja",
+    "name": "ポケットリモコン - Google TV用",
+    "subtitle": "リモコンを無くしてしまったあなたに",
+    "privacyPolicyUrl": "https://github.com/entaku0818/atv-remote/blob/main/docs/release/privacy-ja.md",
+    "privacyChoicesUrl": null,
+    "privacyPolicyText": null
+  }
+}
