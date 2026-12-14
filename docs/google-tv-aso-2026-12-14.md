@@ -82,3 +82,5 @@ ASOCompassの既存3語を再GETし [prechange-baseline.json](google-tv-aso-2026
 mainはfetch後HEADとorigin/main一致（72c39ed）、既存未追跡idle-lock文書は対象外に保全。検証はタイトル21文字・差分1欄・JSONパース・git diff --check。実装変更なしのためビルドは対象外。先の調査文書・証跡も今回のタスク分として保存する。
 
 ハブ回収用: ローカルタイトル21文字へ更新済み、ASCは新版作成を要求し名前欄disabledのため保存不可。ASC変更なし・未提出・未公開。次の必要手続きは新規アプリバージョン作成だが、今回は明示禁止のため実施しない。審査やビルドが必要かはその後の状態次第で未確認。本人への確認はこの具体的制約を根拠に行える。
+
+Git反映: `fe0672b497fc90f59379164667e4bb7e7927b4c0` をmainへ通常push済み。`git ls-remote origin refs/heads/main`で同SHAを確認。既存 `docs/ios-idle-lock-2026-12-06.md` のみ未追跡で保全。
