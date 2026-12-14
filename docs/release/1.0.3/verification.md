@@ -22,4 +22,6 @@ App ID 6831694414 / com.entaku.pocketremote。日本語タイトルのみ「ポ�
 
 ## 提出状態
 
-アップロード完了。ASCのビルド処理完了後、提出して本節を更新する。現時点では公開済みとは扱わない。
+2026-12-15 00:31 JST、ビルド6 VALIDを確認し1.0.3へ選択。暗号化申告usesNonExemptEncryption=false。審査提出後、submissionとappStoreVersion双方のWAITING_FOR_REVIEWを読み戻し確認。releaseType=AFTER_APPROVAL（承認後自動公開）。
+
+Chrome CUAでも「1.0.3 審査待ち」、選択ビルド6、自動リリース選択を確認。現時点では未承認・未公開。提出ID等はsubmission-receipt.json。準備・検証コミットb0ead9f。
