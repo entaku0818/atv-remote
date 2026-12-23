@@ -95,7 +95,7 @@ public struct ClientIdentity {
             kSecAttrLabel as String: label,
         ]
         let status = SecItemAdd(addQuery as CFDictionary, nil)
-        guard status == errSecSuccess || status == errSecDuplicateItem else {
+        guard status == errSecSuccess else {
             throw ATVError.keychain(status, "adding certificate")
         }
     }
@@ -183,7 +183,9 @@ public enum SelfSignedCertificate {
         ]))
         let tbs = ASN1.sequence([
             ASN1.contextConstructed(0, ASN1.integer(2)), // version v3
-            ASN1.integer(1000),
+            // A previous certificate may survive without its device-only key.
+            // Give the replacement a distinct issuer/serial pair in Keychain.
+            ASN1.integer(Int.random(in: 1...Int.max)),
             sha256WithRSA,
             name,
             validity,

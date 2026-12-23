@@ -1,5 +1,5 @@
-Version 1.0.3 (6) — Japanese app name update
-This update only changes the Japanese app name to clarify Google TV compatibility. Functionality and UI are unchanged from approved 1.0.2 (5). The app requires a compatible TV that is powered on and already connected to the same local network.
+Version 1.0.4 (7) — TV reconnection fix
+This update restores pairing credentials when a certificate remains without its device-specific private key. Users may need to pair again. It also improves connection error messages. The app requires a compatible TV that is powered on and already connected to the same local network.
 The previous approval for 1.0.0 (3) included a developer-provided physical-device demonstration on iPhone Air / iOS 27. That historical recording shows the previous UI and is not a recording of this build. No simulator screenshot mode is included in the Release build.
 
 Purpose and audience

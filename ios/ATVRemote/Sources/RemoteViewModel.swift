@@ -1,6 +1,7 @@
 import Combine
 import ATVRemoteKit
 import Foundation
+import Security
 
 /// Outcome of the last button press, shown under the connection status.
 struct ResultMessage: Equatable {
@@ -69,7 +70,22 @@ final class RemoteViewModel: ObservableObject {
             }
         } catch {
             guard generation == attempt else { return }
-            phase = .failed("接続情報を読み込めません。iPhoneのロックを解除して、もう一度お試しください。")
+            switch error {
+            case ATVError.keychain(let status, let operation):
+                ATVLog.error("identity", "Keychain: \(operation) (\(status))")
+                if status == errSecInteractionNotAllowed {
+                    phase = .failed("iPhoneのロックを解除して、再接続してください。")
+                } else {
+                    phase = .failed("接続情報を読み書きできませんでした。再接続してください。（\(status)）")
+                }
+            case ATVError.certificateCreation(let reason):
+                let step = reason.prefix { $0 != ":" }
+                ATVLog.error("identity", "Certificate creation failed: \(step)")
+                phase = .failed("接続用の証明書を作成できませんでした。再接続してください。")
+            default:
+                ATVLog.error("identity", "Unexpected error: \(type(of: error))")
+                phase = .failed("接続情報を準備できませんでした。再接続してください。")
+            }
         }
     }
 
