@@ -31,6 +31,8 @@ final class RemoteViewModel: ObservableObject {
     @Published var deviceDescription = ""
     @Published var currentApp = ""
     @Published var result: ResultMessage?
+    @Published private(set) var isSendingText = false
+    @Published private(set) var textInputResult: ResultMessage?
 
     /// How long to wait for the TV to report a new foreground app after a launch.
     private let launchTimeout: Duration = .seconds(5)
@@ -170,6 +172,26 @@ final class RemoteViewModel: ObservableObject {
         result = ResultMessage(kind: .info, text: "「\(label)」を送信しました")
     }
 
+    func sendText(_ text: String) async {
+        guard !isSendingText else { return }
+        guard phase == .connected, let remote else {
+            textInputResult = ResultMessage(kind: .failure, text: TextInputError.notConnected.localizedDescription)
+            return
+        }
+        let attempt = generation
+        isSendingText = true
+        textInputResult = nil
+        do {
+            try await remote.sendText(text)
+            guard generation == attempt else { return }
+            textInputResult = ResultMessage(kind: .info, text: "文字を送信しました。TVの検索欄を確認してください。")
+        } catch {
+            guard generation == attempt else { return }
+            textInputResult = ResultMessage(kind: .failure, text: error.localizedDescription)
+        }
+        if generation == attempt { isSendingText = false }
+    }
+
     func launch(_ rawURL: String) {
         let url = rawURL.trimmingCharacters(in: .whitespacesAndNewlines)
         log("launch tapped")
@@ -221,6 +243,9 @@ final class RemoteViewModel: ObservableObject {
     }
 
     private func remoteDidClose(_ error: Error?) {
+        generation = UUID()
+        isSendingText = false
+        textInputResult = ResultMessage(kind: .failure, text: TextInputError.notConnected.localizedDescription)
         launchTimeoutTask?.cancel()
         pendingLaunch = nil
         let previous = remote
@@ -246,6 +271,8 @@ final class RemoteViewModel: ObservableObject {
     func disconnect() {
         generation = UUID()
         phase = .idle
+        isSendingText = false
+        textInputResult = nil
         launchTimeoutTask?.cancel()
         pendingLaunch = nil
         pairing?.cancel()

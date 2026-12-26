@@ -8,6 +8,8 @@ struct RemoteView: View {
     @Environment(\.scenePhase) private var scenePhase
     @State private var appLinkURL = ""
     @State private var showAppLink = false
+    @State private var showTextInput = false
+    @State private var searchText = ""
     @ScaledMetric(relativeTo: .body) private var feedbackHeight = 80.0
 
     init(device: DeviceDiscovery.Device) {
@@ -33,6 +35,14 @@ struct RemoteView: View {
                         dpadView(diameter: min(96, (geometry.size.width - 56) / 3))
                         systemKeysView
                         volumeView
+                        Button {
+                            showTextInput = true
+                        } label: {
+                            Label("文字をTVへ", systemImage: "keyboard")
+                                .frame(maxWidth: .infinity, minHeight: 56)
+                        }
+                        .buttonStyle(RemoteControlStyle())
+                        .accessibilityIdentifier("openTextInput")
                         Button {
                             showAppLink = true
                         } label: {
@@ -94,6 +104,9 @@ struct RemoteView: View {
                 }
             }
             .presentationDetents([.medium, .large])
+        }
+        .sheet(isPresented: $showTextInput) {
+            TextInputSheet(viewModel: viewModel, text: $searchText)
         }
         .task {
             #if DEBUG

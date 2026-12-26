@@ -59,6 +59,31 @@ final class ATVRemoteUITests: XCTestCase {
         XCTAssertEqual(input.value as? String, "https://example.com/video")
     }
 
+    func testTextInputSheetRetainsJapaneseAndRejectsDisconnectedSend() {
+        let app = XCUIApplication()
+        app.launchArguments += ["--store-screenshots"]
+        app.launch()
+        app.staticTexts["リビングのTV"].tap()
+        let open = app.buttons["openTextInput"]
+        XCTAssertTrue(open.waitForExistence(timeout: 5))
+        if !open.isHittable { app.swipeUp() }
+        open.tap()
+        let input = app.textFields["tvSearchText"]
+        XCTAssertTrue(input.waitForExistence(timeout: 5))
+        let send = app.buttons["テレビへ送る"]
+        XCTAssertFalse(send.isEnabled)
+        input.tap()
+        input.typeText("日本語の番組")
+        XCTAssertTrue(send.isEnabled)
+        send.tap()
+        XCTAssertTrue(app.staticTexts["textInputResult"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["textInputResult"].label.contains("接続が切れています"))
+        app.buttons["閉じる"].tap()
+        open.tap()
+        XCTAssertEqual(input.value as? String, "日本語の番組")
+        attach(app, name: "japanese-text-input")
+    }
+
     func testRemoteAtAccessibilityTextSize() {
         let app = XCUIApplication()
         app.launchArguments += [

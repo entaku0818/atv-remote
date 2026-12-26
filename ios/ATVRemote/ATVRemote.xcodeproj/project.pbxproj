@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		A51F001234567890ABCDEF01 /* TextInputSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = A51F001234567890ABCDEF02 /* TextInputSheet.swift */; };
 		11D8ACBCDF73B03D320FBECB /* ATVRemoteUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DA4491BBEAD7AD62A216687 /* ATVRemoteUITests.swift */; };
 		3028BEFF76D3D7F01F685977 /* ATVRemoteApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4664435F1B7E83B3420217C /* ATVRemoteApp.swift */; };
 		4F1F49A8EF32EADA2F3F828E /* ATVRemoteKit in Frameworks */ = {isa = PBXBuildFile; productRef = A4A2B49AA87E85AE7091FCA1 /* ATVRemoteKit */; };
@@ -44,6 +45,7 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		A51F001234567890ABCDEF02 /* TextInputSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextInputSheet.swift; sourceTree = "<group>"; };
 		0EB7FC57B6396AA0C8C21D49 /* LogStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogStore.swift; sourceTree = "<group>"; };
 		0FAD701DBF416AA5004A3686 /* LinkHistory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LinkHistory.swift; sourceTree = "<group>"; };
 		2723DBD1F48FB12D8A2F3078 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -137,6 +139,7 @@
 				0EB7FC57B6396AA0C8C21D49 /* LogStore.swift */,
 				BEB82ADB870979D337FBD849 /* RemoteInput.swift */,
 				C39FF96BD136E16F0859228E /* RemoteView.swift */,
+				A51F001234567890ABCDEF02 /* TextInputSheet.swift */,
 				582FD865858A5F843613F20B /* RemoteViewModel.swift */,
 				C14A018F2EEDB49706559063 /* SettingsView.swift */,
 			);
@@ -287,6 +290,7 @@
 				AB89AFBC344AC6AB0DAE848F /* LogStore.swift in Sources */,
 				BF8CD307F20ACCCC68D22294 /* RemoteInput.swift in Sources */,
 				ECD403F6BAFF060AD473A4E4 /* RemoteView.swift in Sources */,
+				A51F001234567890ABCDEF01 /* TextInputSheet.swift in Sources */,
 				F7B2DDAA4C4709F0412C1705 /* RemoteViewModel.swift in Sources */,
 				538B0A620B447B3D096BAB9F /* SettingsView.swift in Sources */,
 			);
