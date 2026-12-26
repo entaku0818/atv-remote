@@ -116,12 +116,17 @@ final class ProtobufConnection: @unchecked Sendable {
         }
     }
 
-    func send(_ message: Data) {
+    func perform(_ action: @escaping @Sendable () -> Void) {
+        queue.async(execute: action)
+    }
+
+    func send(_ message: Data, completion: (@Sendable (Error?) -> Void)? = nil) {
         let label = label
         connection.send(content: MessageFramer.frame(message), completion: .contentProcessed { error in
             if let error {
                 ATVLog.error("connection", "\(label) send failed: \(error)")
             }
+            completion?(error)
         })
     }
 

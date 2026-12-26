@@ -20,6 +20,7 @@ public final class RemoteSession: @unchecked Sendable {
     private let connection: ProtobufConnection
     private let started = AsyncSignal()
     private var isClosed = false
+    private var textInput = TextInputState()
 
     public private(set) var deviceInfo: DeviceInfo?
     public private(set) var isOn = false
@@ -48,6 +49,7 @@ public final class RemoteSession: @unchecked Sendable {
             if self.isConnected {
                 ATVLog.error("remote", "disconnected: \(error.map { "\($0)" } ?? "closed")")
             }
+            self.textInput = TextInputState()
             self.isConnected = false
             self.isClosed = true
             self.resumeStarted(ATVError.connectionClosed(error?.localizedDescription ?? "closed"))
@@ -97,6 +99,29 @@ public final class RemoteSession: @unchecked Sendable {
         send(msg)
     }
 
+    /// Sends confirmed text to the TV's current editor; completion is transport-level only.
+    public func sendText(_ text: String) async throws {
+        try await withCheckedThrowingContinuation { (continuation: CheckedContinuation<Void, Error>) in
+            connection.perform { [self] in
+                do {
+                    guard isConnected, !isClosed else { throw TextInputError.notConnected }
+                    guard activeFeatures & 4 != 0 else { throw TextInputError.unsupported }
+                    let message = try textInput.message(for: text)
+                    let data = try message.serializedData()
+                    connection.send(data) { error in
+                        if let error {
+                            continuation.resume(throwing: error)
+                        } else {
+                            continuation.resume()
+                        }
+                    }
+                } catch {
+                    continuation.resume(throwing: error)
+                }
+            }
+        }
+    }
+
     // MARK: Internals
 
     private func send(_ msg: Remote_RemoteMessage) {
@@ -116,26 +141,10 @@ public final class RemoteSession: @unchecked Sendable {
             return
         }
 
+        textInput.receive(msg)
+        if msg.hasRemoteImeShowRequest || msg.hasRemoteImeBatchEdit { return }
         if msg.hasRemoteConfigure {
-            let cfg = msg.remoteConfigure
-            deviceInfo = DeviceInfo(
-                vendor: cfg.deviceInfo.vendor,
-                model: cfg.deviceInfo.model,
-                version: cfg.deviceInfo.appVersion
-            )
-            activeFeatures = Self.requestedFeatures & UInt32(cfg.code1)
-            ATVLog.info(
-                "remote",
-                "TV \(cfg.deviceInfo.vendor) \(cfg.deviceInfo.model) supports \(Self.describe(UInt32(cfg.code1))); "
-                    + "using \(Self.describe(activeFeatures))"
-            )
-            var reply = Remote_RemoteMessage()
-            reply.remoteConfigure.code1 = Int32(activeFeatures)
-            reply.remoteConfigure.deviceInfo.unknown1 = 1
-            reply.remoteConfigure.deviceInfo.unknown2 = "1"
-            reply.remoteConfigure.deviceInfo.packageName = "atvremote"
-            reply.remoteConfigure.deviceInfo.appVersion = "1.0.0"
-            send(reply)
+            configure(msg.remoteConfigure)
         } else if msg.hasRemoteSetActive {
             ATVLog.debug("remote", "set_active")
             var reply = Remote_RemoteMessage()
@@ -157,10 +166,31 @@ public final class RemoteSession: @unchecked Sendable {
             ATVLog.info("remote", "current app: \(currentApp)")
             onCurrentAppUpdated?(currentApp)
         } else if msg.hasRemoteError {
-            ATVLog.error("remote", "TV returned remote_error for: \(msg.remoteError.message.textFormatString())")
+            ATVLog.error("remote", "TV returned remote_error")
         } else {
-            ATVLog.debug("remote", "unhandled message: \(msg.textFormatString())")
+            ATVLog.debug("remote", "unhandled remote message")
         }
+    }
+
+    private func configure(_ cfg: Remote_RemoteConfigure) {
+        deviceInfo = DeviceInfo(
+            vendor: cfg.deviceInfo.vendor,
+            model: cfg.deviceInfo.model,
+            version: cfg.deviceInfo.appVersion
+        )
+        activeFeatures = Self.requestedFeatures & UInt32(cfg.code1)
+        ATVLog.info(
+            "remote",
+            "TV \(cfg.deviceInfo.vendor) \(cfg.deviceInfo.model) supports \(Self.describe(UInt32(cfg.code1))); "
+                + "using \(Self.describe(activeFeatures))"
+        )
+        var reply = Remote_RemoteMessage()
+        reply.remoteConfigure.code1 = Int32(activeFeatures)
+        reply.remoteConfigure.deviceInfo.unknown1 = 1
+        reply.remoteConfigure.deviceInfo.unknown2 = "1"
+        reply.remoteConfigure.deviceInfo.packageName = "atvremote"
+        reply.remoteConfigure.deviceInfo.appVersion = "1.0.0"
+        send(reply)
     }
 
     private static func describe(_ features: UInt32) -> String {
