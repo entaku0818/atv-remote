@@ -1,0 +1,13 @@
+{
+  "observed_at": "2026-12-26T15:47:51.656640+00:00",
+  "appId": "6831694414",
+  "version": "1.0.5",
+  "build": "8",
+  "buildId": "c371470d-4849-4c10-94b8-a87792d51067",
+  "versionId": "08b0d25b-df97-47fb-ba03-c018739e5d18",
+  "submissionId": "8191d280-c543-4ebb-af37-b1911c1eb499",
+  "submissionState": "WAITING_FOR_REVIEW",
+  "submittedDate": "2026-12-26T15:47:49.23Z",
+  "appStoreState": "WAITING_FOR_REVIEW",
+  "releaseType": "AFTER_APPROVAL"
+}
